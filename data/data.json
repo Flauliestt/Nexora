@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "generated": "2026-11-30T11:33:39Z",
+ "generated": "2026-12-01T19:15:00Z",
  "updated": {
-  "dota.teams": "2026-11-30T11:33:39Z",
-  "dota.meta": "2026-11-30T11:33:39Z",
-  "dota.matches": "2026-11-30T11:33:39Z",
-  "dota.players": "2026-11-30T11:33:39Z",
-  "cs.teams": "2026-11-30T11:33:39Z",
-  "dota.tournaments": "2026-11-30T11:33:39Z",
-  "cs.tournaments": "2026-11-30T11:33:39Z",
-  "valorant.tournaments": "2026-11-30T11:33:39Z",
-  "pubg.tournaments": "2026-11-30T11:33:39Z",
-  "fortnite.tournaments": "2026-11-30T11:33:39Z"
+  "dota.teams": "2026-12-01T19:15:00Z",
+  "dota.meta": "2026-12-01T19:15:00Z",
+  "dota.matches": "2026-12-01T19:15:00Z",
+  "dota.players": "2026-12-01T19:15:00Z",
+  "cs.teams": "2026-12-01T19:15:00Z",
+  "dota.tournaments": "2026-12-01T19:15:00Z",
+  "cs.tournaments": "2026-12-01T19:15:00Z",
+  "valorant.tournaments": "2026-12-01T19:15:00Z",
+  "pubg.tournaments": "2026-12-01T19:15:00Z",
+  "fortnite.tournaments": "2026-12-01T19:15:00Z"
  },
  "sources": {
   "dota.teams": {
@@ -203,167 +203,167 @@
     "pro": [
      {
       "hero": "Windranger",
-      "picks": 23,
+      "picks": 15,
       "bans": 5,
-      "wr": 60.9
+      "wr": 53.3
      },
      {
       "hero": "Earthshaker",
-      "picks": 19,
-      "bans": 17,
-      "wr": 52.6
-     },
-     {
-      "hero": "Kez",
-      "picks": 17,
-      "bans": 17,
-      "wr": 41.2
+      "picks": 14,
+      "bans": 15,
+      "wr": 42.9
      },
      {
       "hero": "Sand King",
-      "picks": 15,
-      "bans": 13,
-      "wr": 33.3
-     },
-     {
-      "hero": "Shadow Demon",
-      "picks": 15,
-      "bans": 21,
-      "wr": 60.0
-     },
-     {
-      "hero": "Witch Doctor",
-      "picks": 14,
-      "bans": 4,
-      "wr": 64.3
-     },
-     {
-      "hero": "Warlock",
-      "picks": 13,
-      "bans": 8,
-      "wr": 53.8
-     },
-     {
-      "hero": "Grimstroke",
       "picks": 12,
-      "bans": 0,
+      "bans": 11,
       "wr": 41.7
      },
      {
-      "hero": "Beastmaster",
-      "picks": 11,
-      "bans": 20,
-      "wr": 27.3
+      "hero": "Witch Doctor",
+      "picks": 12,
+      "bans": 3,
+      "wr": 58.3
      },
      {
-      "hero": "Rubick",
-      "picks": 11,
-      "bans": 2,
-      "wr": 36.4
+      "hero": "Warlock",
+      "picks": 10,
+      "bans": 8,
+      "wr": 40.0
+     },
+     {
+      "hero": "Shadow Demon",
+      "picks": 10,
+      "bans": 15,
+      "wr": 70.0
+     },
+     {
+      "hero": "Kez",
+      "picks": 10,
+      "bans": 14,
+      "wr": 30.0
+     },
+     {
+      "hero": "Largo",
+      "picks": 10,
+      "bans": 10,
+      "wr": 90.0
+     },
+     {
+      "hero": "Monkey King",
+      "picks": 9,
+      "bans": 19,
+      "wr": 88.9
+     },
+     {
+      "hero": "Grimstroke",
+      "picks": 9,
+      "bans": 0,
+      "wr": 55.6
      }
     ],
     "high_best": [
      {
       "hero": "Omniknight",
-      "picks": 39516,
-      "wr": 55.3
+      "picks": 44783,
+      "wr": 55.2
      },
      {
       "hero": "Dazzle",
-      "picks": 50320,
-      "wr": 54.1
+      "picks": 52188,
+      "wr": 53.9
      },
      {
       "hero": "Abaddon",
-      "picks": 77262,
-      "wr": 53.6
+      "picks": 79275,
+      "wr": 53.5
      },
      {
       "hero": "Grimstroke",
-      "picks": 50058,
+      "picks": 53780,
       "wr": 53.5
      },
      {
       "hero": "Nyx Assassin",
-      "picks": 42889,
+      "picks": 44975,
       "wr": 53.4
      },
      {
+      "hero": "Beastmaster",
+      "picks": 29434,
+      "wr": 52.9
+     },
+     {
       "hero": "Monkey King",
-      "picks": 69079,
-      "wr": 52.7
+      "picks": 77468,
+      "wr": 52.5
      },
      {
       "hero": "Wraith King",
-      "picks": 35030,
-      "wr": 52.6
-     },
-     {
-      "hero": "Beastmaster",
-      "picks": 28608,
-      "wr": 52.6
-     },
-     {
-      "hero": "Riki",
-      "picks": 61852,
+      "picks": 36802,
       "wr": 52.5
      },
      {
       "hero": "Sven",
-      "picks": 55586,
+      "picks": 57772,
       "wr": 52.4
+     },
+     {
+      "hero": "Shadow Shaman",
+      "picks": 41970,
+      "wr": 52.2
      }
     ],
     "high_popular": [
      {
       "hero": "Pudge",
-      "picks": 100997,
+      "picks": 107145,
       "wr": 47.8
      },
      {
       "hero": "Rubick",
-      "picks": 91335,
+      "picks": 96872,
       "wr": 49.5
      },
      {
       "hero": "Earthshaker",
-      "picks": 82236,
+      "picks": 87943,
       "wr": 51.6
      },
      {
-      "hero": "Abaddon",
-      "picks": 77262,
-      "wr": 53.6
-     },
-     {
       "hero": "Sand King",
-      "picks": 74153,
-      "wr": 51.2
+      "picks": 79602,
+      "wr": 51.1
      },
      {
-      "hero": "Invoker",
-      "picks": 72090,
-      "wr": 49.8
+      "hero": "Abaddon",
+      "picks": 79275,
+      "wr": 53.5
      },
      {
       "hero": "Monkey King",
-      "picks": 69079,
-      "wr": 52.7
+      "picks": 77468,
+      "wr": 52.5
      },
      {
-      "hero": "Lion",
-      "picks": 68993,
-      "wr": 48.7
+      "hero": "Invoker",
+      "picks": 76048,
+      "wr": 49.8
      },
      {
       "hero": "Windranger",
-      "picks": 68890,
-      "wr": 50.7
+      "picks": 74739,
+      "wr": 50.9
      },
      {
-      "hero": "Phantom Assassin",
-      "picks": 66410,
-      "wr": 50.2
+      "hero": "Lion",
+      "picks": 72832,
+      "wr": 48.6
+     },
+     {
+      "hero": "Magnus",
+      "picks": 67119,
+      "wr": 51.6
      }
     ]
    },
@@ -453,22 +453,22 @@
     "europe": [
      {
       "rank": 1,
+      "name": "Wisper",
+      "team": ""
+     },
+     {
+      "rank": 2,
       "name": "Pure",
       "team": "1win"
      },
      {
-      "rank": 2,
+      "rank": 3,
       "name": "9Class",
       "team": "PV"
      },
      {
-      "rank": 3,
-      "name": "Nightfall",
-      "team": ""
-     },
-     {
       "rank": 4,
-      "name": "Wisper",
+      "name": "Nightfall",
       "team": ""
      },
      {
@@ -478,18 +478,18 @@
      },
      {
       "rank": 6,
-      "name": "Niku",
-      "team": "NAVI"
-     },
-     {
-      "rank": 7,
       "name": "医者watson",
       "team": "TY"
      },
      {
+      "rank": 7,
+      "name": "Niku",
+      "team": "NAVI"
+     },
+     {
       "rank": 8,
-      "name": "bzm",
-      "team": "1win"
+      "name": "CHIRAJUNIOR",
+      "team": "TY"
      },
      {
       "rank": 9,
@@ -497,9 +497,9 @@
       "team": "TY"
      },
      {
-      "rank": 10,
-      "name": "Saberlight",
-      "team": ""
+      "rank": 9,
+      "name": "bzm",
+      "team": "1win"
      }
     ],
     "americas": [
@@ -540,13 +540,13 @@
      },
      {
       "rank": 8,
-      "name": "TUNKO",
+      "name": "6 cifras en el banco idc mmr",
       "team": ""
      },
      {
       "rank": 9,
-      "name": "6 cifras en el banco idc mmr",
-      "team": ""
+      "name": "Natsumi ><",
+      "team": "WAE"
      },
      {
       "rank": 10,
@@ -577,13 +577,13 @@
      },
      {
       "rank": 6,
-      "name": "V",
+      "name": "巨丑的两脚鲸鱼",
       "team": ""
      },
      {
-      "rank": 7,
-      "name": "陶一飞",
-      "team": "only"
+      "rank": 6,
+      "name": "V",
+      "team": ""
      },
      {
       "rank": 8,
@@ -592,12 +592,12 @@
      },
      {
       "rank": 9,
-      "name": "Monet",
+      "name": "想要一点甜甜吗",
       "team": ""
      },
      {
       "rank": 10,
-      "name": "Agonize",
+      "name": "Monet",
       "team": ""
      }
     ],
@@ -634,12 +634,12 @@
      },
      {
       "rank": 7,
-      "name": "Se7en",
+      "name": "sry im noob",
       "team": ""
      },
      {
       "rank": 8,
-      "name": "sry im noob",
+      "name": "Se7en",
       "team": ""
      },
      {
@@ -1470,7 +1470,7 @@
      "winner": null,
      "runner_up": null,
      "tier": "S",
-     "status": "upcoming"
+     "status": "ongoing"
     },
     {
      "name": "PUBG Global Series 2026 Circuit 4 Series Final",
