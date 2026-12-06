@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "generated": "2026-12-05T10:40:40Z",
+ "generated": "2026-12-06T10:21:21Z",
  "updated": {
-  "dota.teams": "2026-12-05T10:40:40Z",
-  "dota.meta": "2026-12-05T10:40:40Z",
-  "dota.matches": "2026-12-05T10:40:40Z",
-  "dota.players": "2026-12-05T10:40:40Z",
-  "cs.teams": "2026-12-05T10:40:40Z",
-  "dota.tournaments": "2026-12-05T10:40:40Z",
-  "cs.tournaments": "2026-12-05T10:40:40Z",
-  "valorant.tournaments": "2026-12-05T10:40:40Z",
-  "pubg.tournaments": "2026-12-05T10:40:40Z",
-  "fortnite.tournaments": "2026-12-05T10:40:40Z"
+  "dota.teams": "2026-12-06T10:21:21Z",
+  "dota.meta": "2026-12-06T10:21:21Z",
+  "dota.matches": "2026-12-06T10:21:21Z",
+  "dota.players": "2026-12-06T10:21:21Z",
+  "cs.teams": "2026-12-06T10:21:21Z",
+  "dota.tournaments": "2026-12-06T10:21:21Z",
+  "cs.tournaments": "2026-12-06T10:21:21Z",
+  "valorant.tournaments": "2026-12-06T10:21:21Z",
+  "pubg.tournaments": "2026-12-06T10:21:21Z",
+  "fortnite.tournaments": "2026-12-06T10:21:21Z"
  },
  "sources": {
   "dota.teams": {
@@ -67,386 +67,386 @@
      "rank": 1,
      "name": "Team Yandex",
      "tag": "TY",
-     "rating": 1547,
-     "wins": 251,
+     "rating": 1568,
+     "wins": 253,
      "losses": 152,
-     "last": "2026-12-04"
+     "last": "2026-12-05"
     },
     {
      "rank": 2,
      "name": "Team Liquid",
      "tag": "Liquid",
-     "rating": 1501,
-     "wins": 1914,
+     "rating": 1511,
+     "wins": 1916,
      "losses": 1302,
-     "last": "2026-12-04"
+     "last": "2026-12-05"
     },
     {
      "rank": 3,
      "name": "Team Spirit",
      "tag": "TSpirit",
-     "rating": 1478,
+     "rating": 1431,
      "wins": 988,
-     "losses": 660,
-     "last": "2026-12-04"
+     "losses": 662,
+     "last": "2026-12-05"
     },
     {
      "rank": 4,
      "name": "PARIVISION",
      "tag": "PV",
-     "rating": 1450,
-     "wins": 98,
-     "losses": 52,
-     "last": "2026-12-04"
+     "rating": 1426,
+     "wins": 99,
+     "losses": 54,
+     "last": "2026-12-05"
     },
     {
      "rank": 5,
      "name": "Natus Vincere",
      "tag": "NAVI",
-     "rating": 1426,
+     "rating": 1405,
      "wins": 1538,
-     "losses": 1237,
-     "last": "2026-12-04"
+     "losses": 1239,
+     "last": "2026-12-05"
     },
     {
      "rank": 6,
      "name": "1win",
      "tag": "1win",
-     "rating": 1373,
-     "wins": 51,
-     "losses": 49,
-     "last": "2026-12-04"
+     "rating": 1397,
+     "wins": 53,
+     "losses": 50,
+     "last": "2026-12-05"
     },
     {
      "rank": 7,
-     "name": "Aurora Gaming",
-     "tag": "Aurora",
-     "rating": 1311,
-     "wins": 414,
-     "losses": 308,
-     "last": "2026-12-04"
+     "name": "OG",
+     "tag": "OG",
+     "rating": 1341,
+     "wins": 1273,
+     "losses": 1000,
+     "last": "2026-12-05"
     },
     {
      "rank": 8,
-     "name": "OG",
-     "tag": "OG",
-     "rating": 1311,
-     "wins": 1271,
-     "losses": 1000,
-     "last": "2026-12-04"
+     "name": "LGD Gaming",
+     "tag": "LGD",
+     "rating": 1323,
+     "wins": 1852,
+     "losses": 1145,
+     "last": "2026-12-05"
     },
     {
      "rank": 9,
      "name": "Xtreme Gaming",
      "tag": "XG",
-     "rating": 1293,
-     "wins": 636,
+     "rating": 1316,
+     "wins": 638,
      "losses": 523,
-     "last": "2026-12-04"
+     "last": "2026-12-05"
     },
     {
      "rank": 10,
-     "name": "LGD Gaming",
-     "tag": "LGD",
-     "rating": 1276,
-     "wins": 1850,
-     "losses": 1145,
-     "last": "2026-12-04"
+     "name": "Aurora Gaming",
+     "tag": "Aurora",
+     "rating": 1280,
+     "wins": 414,
+     "losses": 310,
+     "last": "2026-12-05"
     },
     {
      "rank": 11,
      "name": "GamerLegion",
      "tag": "GL",
-     "rating": 1252,
-     "wins": 148,
-     "losses": 150,
-     "last": "2026-12-04"
+     "rating": 1257,
+     "wins": 150,
+     "losses": 151,
+     "last": "2026-12-05"
     },
     {
      "rank": 12,
-     "name": "Team Tidebound",
-     "tag": "TT",
-     "rating": 1238,
-     "wins": 153,
-     "losses": 115,
-     "last": "2026-12-04"
+     "name": "CyberHero",
+     "tag": "CyberHero",
+     "rating": 1240,
+     "wins": 58,
+     "losses": 44,
+     "last": "2026-12-05"
     },
     {
      "rank": 13,
-     "name": "Team Resilience",
-     "tag": "Resilience",
-     "rating": 1233,
-     "wins": 61,
-     "losses": 57,
-     "last": "2026-12-04"
+     "name": "Team Nemesis",
+     "tag": "NMSS",
+     "rating": 1227,
+     "wins": 156,
+     "losses": 145,
+     "last": "2026-12-05"
     },
     {
      "rank": 14,
-     "name": "CyberHero",
-     "tag": "CyberHero",
-     "rating": 1230,
-     "wins": 56,
-     "losses": 43,
-     "last": "2026-12-04"
-    },
-    {
-     "rank": 15,
      "name": "BETBOOM TEAM",
      "tag": "BETBOOM",
      "rating": 1224,
      "wins": 707,
      "losses": 561,
      "last": "2026-10-27"
+    },
+    {
+     "rank": 15,
+     "name": "Klim Sani4",
+     "tag": "KS",
+     "rating": 1218,
+     "wins": 30,
+     "losses": 11,
+     "last": "2026-09-13"
     }
    ],
    "meta": {
     "pro": [
      {
       "hero": "Windranger",
-      "picks": 52,
-      "bans": 24,
-      "wr": 48.1
+      "picks": 56,
+      "bans": 35,
+      "wr": 51.8
      },
      {
       "hero": "Witch Doctor",
-      "picks": 39,
-      "bans": 21,
-      "wr": 64.1
+      "picks": 47,
+      "bans": 28,
+      "wr": 57.4
+     },
+     {
+      "hero": "Magnus",
+      "picks": 41,
+      "bans": 54,
+      "wr": 46.3
      },
      {
       "hero": "Earthshaker",
-      "picks": 36,
-      "bans": 32,
-      "wr": 52.8
+      "picks": 39,
+      "bans": 42,
+      "wr": 56.4
+     },
+     {
+      "hero": "Kez",
+      "picks": 39,
+      "bans": 49,
+      "wr": 61.5
+     },
+     {
+      "hero": "Sand King",
+      "picks": 38,
+      "bans": 49,
+      "wr": 57.9
+     },
+     {
+      "hero": "Dark Willow",
+      "picks": 37,
+      "bans": 21,
+      "wr": 37.8
      },
      {
       "hero": "Warlock",
       "picks": 34,
-      "bans": 9,
-      "wr": 32.4
-     },
-     {
-      "hero": "Sand King",
-      "picks": 32,
-      "bans": 40,
-      "wr": 53.1
+      "bans": 12,
+      "wr": 41.2
      },
      {
       "hero": "Largo",
-      "picks": 31,
-      "bans": 39,
-      "wr": 51.6
+      "picks": 34,
+      "bans": 49,
+      "wr": 55.9
      },
      {
-      "hero": "Magnus",
-      "picks": 30,
-      "bans": 48,
-      "wr": 50.0
-     },
-     {
-      "hero": "Kez",
-      "picks": 30,
-      "bans": 41,
-      "wr": 70.0
-     },
-     {
-      "hero": "Monkey King",
-      "picks": 29,
-      "bans": 66,
-      "wr": 58.6
-     },
-     {
-      "hero": "Dark Willow",
-      "picks": 29,
-      "bans": 20,
-      "wr": 41.4
+      "hero": "Dragon Knight",
+      "picks": 32,
+      "bans": 14,
+      "wr": 56.2
      }
     ],
     "high_best": [
      {
       "hero": "Omniknight",
-      "picks": 40093,
-      "wr": 54.5
+      "picks": 37885,
+      "wr": 54.6
      },
      {
       "hero": "Abaddon",
-      "picks": 59971,
+      "picks": 55423,
       "wr": 54.1
      },
      {
       "hero": "Beastmaster",
-      "picks": 24061,
-      "wr": 53.9
-     },
-     {
-      "hero": "Dazzle",
-      "picks": 40263,
+      "picks": 22826,
       "wr": 53.8
      },
      {
-      "hero": "Nyx Assassin",
-      "picks": 35509,
-      "wr": 53.1
+      "hero": "Dazzle",
+      "picks": 37656,
+      "wr": 53.5
      },
      {
-      "hero": "Grimstroke",
-      "picks": 44556,
-      "wr": 53.0
+      "hero": "Nyx Assassin",
+      "picks": 33047,
+      "wr": 53.2
      },
      {
       "hero": "Faceless Void",
-      "picks": 25671,
-      "wr": 52.8
+      "picks": 26212,
+      "wr": 53.0
+     },
+     {
+      "hero": "Grimstroke",
+      "picks": 41887,
+      "wr": 52.7
      },
      {
       "hero": "Sven",
-      "picks": 46794,
-      "wr": 52.3
+      "picks": 44631,
+      "wr": 52.2
      },
      {
       "hero": "Riki",
-      "picks": 42170,
-      "wr": 52.3
+      "picks": 37928,
+      "wr": 52.2
      },
      {
-      "hero": "Lich",
-      "picks": 38829,
+      "hero": "Wraith King",
+      "picks": 27471,
       "wr": 52.2
      }
     ],
     "high_popular": [
      {
       "hero": "Pudge",
-      "picks": 88026,
+      "picks": 83807,
       "wr": 47.7
      },
      {
       "hero": "Rubick",
-      "picks": 78905,
-      "wr": 49.4
+      "picks": 74512,
+      "wr": 49.5
      },
      {
       "hero": "Earthshaker",
-      "picks": 71910,
-      "wr": 51.7
+      "picks": 68039,
+      "wr": 51.8
      },
      {
       "hero": "Monkey King",
-      "picks": 70596,
+      "picks": 67849,
       "wr": 52.0
      },
      {
+      "hero": "Windranger",
+      "picks": 61353,
+      "wr": 51.3
+     },
+     {
       "hero": "Sand King",
-      "picks": 64102,
+      "picks": 60235,
       "wr": 50.9
      },
      {
-      "hero": "Windranger",
-      "picks": 64099,
-      "wr": 51.4
-     },
-     {
       "hero": "Invoker",
-      "picks": 61315,
-      "wr": 49.9
-     },
-     {
-      "hero": "Abaddon",
-      "picks": 59971,
-      "wr": 54.1
+      "picks": 57978,
+      "wr": 49.8
      },
      {
       "hero": "Lion",
-      "picks": 59765,
-      "wr": 49.1
+      "picks": 56692,
+      "wr": 49.3
+     },
+     {
+      "hero": "Abaddon",
+      "picks": 55423,
+      "wr": 54.1
      },
      {
       "hero": "Magnus",
-      "picks": 56707,
-      "wr": 51.3
+      "picks": 54715,
+      "wr": 51.2
      }
     ]
    },
    "matches": [
     {
      "league": "DreamLeague Season 30",
-     "radiant": "LGD Gaming",
-     "dire": "Yellow Submarine",
-     "score": "30:19",
-     "winner": "LGD Gaming",
-     "date": "2026-12-04"
+     "radiant": "Froglings",
+     "dire": "GamerLegion",
+     "score": "11:47",
+     "winner": "GamerLegion",
+     "date": "2026-12-05"
     },
     {
      "league": "DreamLeague Season 30",
-     "radiant": "Team Tidebound",
+     "radiant": "Yellow Submarine",
+     "dire": "CyberHero",
+     "score": "16:35",
+     "winner": "CyberHero",
+     "date": "2026-12-05"
+    },
+    {
+     "league": "DreamLeague Season 30",
+     "radiant": "PARIVISION",
+     "dire": "1win",
+     "score": "13:29",
+     "winner": "1win",
+     "date": "2026-12-05"
+    },
+    {
+     "league": "DreamLeague Season 30",
+     "radiant": "GamerLegion",
      "dire": "Froglings",
-     "score": "53:33",
-     "winner": "Team Tidebound",
-     "date": "2026-12-04"
+     "score": "32:12",
+     "winner": "GamerLegion",
+     "date": "2026-12-05"
     },
     {
      "league": "DreamLeague Season 30",
-     "radiant": "Inner Circle x Insanity",
-     "dire": "Team Resilience",
-     "score": "30:9",
-     "winner": "Inner Circle x Insanity",
-     "date": "2026-12-04"
+     "radiant": "PARIVISION",
+     "dire": "1win",
+     "score": "33:14",
+     "winner": "PARIVISION",
+     "date": "2026-12-05"
     },
     {
      "league": "DreamLeague Season 30",
-     "radiant": "Team Yandex",
-     "dire": "PARIVISION",
-     "score": "39:25",
-     "winner": "Team Yandex",
-     "date": "2026-12-04"
-    },
-    {
-     "league": "DreamLeague Season 30",
-     "radiant": "LGD Gaming",
-     "dire": "Yellow Submarine",
-     "score": "12:37",
+     "radiant": "Yellow Submarine",
+     "dire": "CyberHero",
+     "score": "56:17",
      "winner": "Yellow Submarine",
-     "date": "2026-12-04"
+     "date": "2026-12-05"
     },
     {
      "league": "DreamLeague Season 30",
-     "radiant": "Inner Circle x Insanity",
-     "dire": "Team Resilience",
-     "score": "9:41",
-     "winner": "Team Resilience",
-     "date": "2026-12-04"
-    },
-    {
-     "league": "DreamLeague Season 30",
-     "radiant": "Team Tidebound",
-     "dire": "Froglings",
-     "score": "15:25",
-     "winner": "Froglings",
-     "date": "2026-12-04"
-    },
-    {
-     "league": "DreamLeague Season 30",
-     "radiant": "Team Yandex",
-     "dire": "PARIVISION",
-     "score": "28:14",
-     "winner": "Team Yandex",
-     "date": "2026-12-04"
-    },
-    {
-     "league": "DreamLeague Season 30",
-     "radiant": "LGD Gaming",
-     "dire": "Yellow Submarine",
-     "score": "38:25",
-     "winner": "LGD Gaming",
-     "date": "2026-12-04"
-    },
-    {
-     "league": "DreamLeague Season 30",
-     "radiant": "Team Resilience",
+     "radiant": "DO KONCA",
      "dire": "Inner Circle x Insanity",
-     "score": "12:30",
-     "winner": "Inner Circle x Insanity",
-     "date": "2026-12-04"
+     "score": "55:32",
+     "winner": "DO KONCA",
+     "date": "2026-12-05"
+    },
+    {
+     "league": "DreamLeague Season 30",
+     "radiant": "GamerLegion",
+     "dire": "Froglings",
+     "score": "22:32",
+     "winner": "Froglings",
+     "date": "2026-12-05"
+    },
+    {
+     "league": "DreamLeague Season 30",
+     "radiant": "1win",
+     "dire": "PARIVISION",
+     "score": "33:21",
+     "winner": "1win",
+     "date": "2026-12-05"
+    },
+    {
+     "league": "DreamLeague Season 30",
+     "radiant": "CyberHero",
+     "dire": "Yellow Submarine",
+     "score": "25:14",
+     "winner": "CyberHero",
+     "date": "2026-12-05"
     }
    ],
    "players": {
@@ -463,38 +463,38 @@
      },
      {
       "rank": 3,
-      "name": "Pure",
+      "name": "bzm",
       "team": "1win"
      },
      {
-      "rank": 3,
+      "rank": 4,
       "name": "Niku",
       "team": "NAVI"
      },
      {
       "rank": 5,
+      "name": "Pure",
+      "team": "1win"
+     },
+     {
+      "rank": 6,
       "name": "Satanic",
       "team": "PV"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "name": "Arkadiy Khromaev",
       "team": ""
      },
      {
-      "rank": 7,
-      "name": "bzm",
-      "team": "1win"
-     },
-     {
-      "rank": 7,
-      "name": "Nightfall",
-      "team": ""
+      "rank": 8,
+      "name": "DM",
+      "team": "TY"
      },
      {
       "rank": 9,
-      "name": "DM",
-      "team": "TY"
+      "name": "Nightfall",
+      "team": ""
      },
      {
       "rank": 10,
@@ -510,28 +510,28 @@
      },
      {
       "rank": 2,
-      "name": "емо",
-      "team": "emo4ka"
-     },
-     {
-      "rank": 3,
       "name": "Milnil",
       "team": "SM"
      },
      {
-      "rank": 4,
+      "rank": 3,
       "name": "sanity is gone",
       "team": "NALH"
      },
      {
-      "rank": 5,
+      "rank": 4,
       "name": "Bitelo-",
       "team": ""
      },
      {
-      "rank": 6,
+      "rank": 5,
       "name": "SoLotic",
       "team": "Awake"
+     },
+     {
+      "rank": 6,
+      "name": "AlienManaBanana",
+      "team": ""
      },
      {
       "rank": 7,
@@ -540,13 +540,13 @@
      },
      {
       "rank": 8,
-      "name": "AlienManaBanana",
-      "team": ""
+      "name": "Karl",
+      "team": "XG"
      },
      {
       "rank": 9,
-      "name": "Karl",
-      "team": "XG"
+      "name": "CanadianSerge",
+      "team": ""
      },
      {
       "rank": 10,
@@ -562,64 +562,64 @@
      },
      {
       "rank": 3,
-      "name": "S1mple",
-      "team": ""
-     },
-     {
-      "rank": 4,
       "name": "jose",
       "team": ""
      },
      {
-      "rank": 5,
-      "name": "Axiomatic",
-      "team": ""
-     },
-     {
-      "rank": 6,
+      "rank": 4,
       "name": "V",
       "team": ""
      },
      {
-      "rank": 7,
+      "rank": 5,
       "name": "BEEBIE",
       "team": ""
      },
      {
-      "rank": 8,
+      "rank": 6,
       "name": "想要一点甜甜吗",
       "team": ""
      },
      {
-      "rank": 9,
+      "rank": 7,
+      "name": "常遇春",
+      "team": ""
+     },
+     {
+      "rank": 7,
       "name": "Agonize",
       "team": ""
      },
      {
       "rank": 9,
-      "name": "常遇春",
+      "name": "英语达人程清泉",
+      "team": ""
+     },
+     {
+      "rank": 10,
+      "name": "monet",
       "team": ""
      }
     ],
     "china": [
      {
       "rank": 1,
-      "name": "天国大哥",
-      "team": ""
-     },
-     {
-      "rank": 2,
-      "name": "wuyou",
-      "team": ""
-     },
-     {
-      "rank": 3,
       "name": "雁荡超神姝",
       "team": ""
      },
      {
+      "rank": 2,
+      "name": "天国大哥",
+      "team": ""
+     },
+     {
+      "rank": 3,
+      "name": "wuyou",
+      "team": ""
+     },
+     {
       "rank": 4,
-      "name": "妈的跟你们爆啦",
+      "name": "saki",
       "team": ""
      },
      {
@@ -629,27 +629,27 @@
      },
      {
       "rank": 6,
-      "name": "saki",
-      "team": ""
-     },
-     {
-      "rank": 7,
       "name": "Se7en",
       "team": ""
      },
      {
-      "rank": 8,
+      "rank": 7,
       "name": "tch.",
       "team": ""
      },
      {
+      "rank": 8,
+      "name": "VST大炮",
+      "team": ""
+     },
+     {
       "rank": 9,
-      "name": "Зая",
+      "name": "一骑绝橙",
       "team": ""
      },
      {
       "rank": 10,
-      "name": "一骑绝橙",
+      "name": "CARROxx",
       "team": ""
      }
     ]
