@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-13T15:57:51Z",
+ "generated": "2026-12-14T17:24:03Z",
  "updated": {
-  "dota.teams": "2026-12-13T15:57:51Z",
-  "dota.meta": "2026-12-13T15:57:51Z",
-  "dota.matches": "2026-12-13T15:57:51Z",
-  "dota.players": "2026-12-13T15:57:51Z",
-  "cs.teams": "2026-12-13T15:57:51Z",
+  "dota.teams": "2026-12-14T17:24:03Z",
+  "dota.meta": "2026-12-14T17:24:03Z",
+  "dota.matches": "2026-12-14T17:24:03Z",
+  "dota.players": "2026-12-14T17:24:03Z",
+  "cs.teams": "2026-12-14T17:24:03Z",
   "dota.tournaments": "2026-12-13T15:57:51Z",
   "cs.tournaments": "2026-12-13T15:57:51Z",
   "valorant.tournaments": "2026-12-13T15:57:51Z",
@@ -40,24 +40,24 @@
    "note": "нет секрета PUBG_API_KEY"
   },
   "dota.tournaments": {
-   "ok": true,
-   "n": 23
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; Tier_1_Tournaments: HTTP 429 (liquipedia.net/dota2/api.php); Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Tier_2_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены"
   },
   "cs.tournaments": {
-   "ok": true,
-   "n": 23
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
   },
   "valorant.tournaments": {
-   "ok": true,
-   "n": 18
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
   },
   "pubg.tournaments": {
-   "ok": true,
-   "n": 13
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
   },
   "fortnite.tournaments": {
-   "ok": true,
-   "n": 12
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
   }
  },
  "games": {
@@ -67,18 +67,18 @@
      "rank": 1,
      "name": "Team Yandex",
      "tag": "TY",
-     "rating": 1651,
-     "wins": 263,
-     "losses": 152,
-     "last": "2026-12-12"
+     "rating": 1605,
+     "wins": 265,
+     "losses": 155,
+     "last": "2026-12-13"
     },
     {
      "rank": 2,
      "name": "Team Liquid",
      "tag": "Liquid",
-     "rating": 1510,
-     "wins": 1924,
-     "losses": 1309,
+     "rating": 1557,
+     "wins": 1927,
+     "losses": 1311,
      "last": "2026-12-13"
     },
     {
@@ -204,249 +204,249 @@
      {
       "hero": "Windranger",
       "picks": 55,
-      "bans": 30,
-      "wr": 47.3
+      "bans": 24,
+      "wr": 43.6
      },
      {
       "hero": "Magnus",
-      "picks": 44,
-      "bans": 48,
-      "wr": 54.5
+      "picks": 47,
+      "bans": 44,
+      "wr": 57.4
      },
      {
       "hero": "Sand King",
-      "picks": 41,
-      "bans": 55,
-      "wr": 56.1
-     },
-     {
-      "hero": "Witch Doctor",
-      "picks": 40,
-      "bans": 24,
-      "wr": 57.5
+      "picks": 43,
+      "bans": 46,
+      "wr": 48.8
      },
      {
       "hero": "Shadow Demon",
       "picks": 38,
-      "bans": 61,
-      "wr": 60.5
+      "bans": 59,
+      "wr": 55.3
+     },
+     {
+      "hero": "Witch Doctor",
+      "picks": 36,
+      "bans": 22,
+      "wr": 44.4
      },
      {
       "hero": "Monkey King",
       "picks": 36,
-      "bans": 73,
-      "wr": 41.7
+      "bans": 64,
+      "wr": 52.8
+     },
+     {
+      "hero": "Techies",
+      "picks": 33,
+      "bans": 13,
+      "wr": 51.5
      },
      {
       "hero": "Void Spirit",
-      "picks": 33,
+      "picks": 32,
       "bans": 20,
-      "wr": 36.4
+      "wr": 53.1
      },
      {
       "hero": "Dazzle",
-      "picks": 32,
-      "bans": 14,
-      "wr": 46.9
-     },
-     {
-      "hero": "Kez",
-      "picks": 32,
-      "bans": 51,
-      "wr": 43.8
+      "picks": 31,
+      "bans": 17,
+      "wr": 48.4
      },
      {
       "hero": "Earthshaker",
       "picks": 30,
-      "bans": 45,
-      "wr": 46.7
+      "bans": 40,
+      "wr": 50.0
      }
     ],
     "high_best": [
      {
       "hero": "Omniknight",
-      "picks": 34809,
-      "wr": 55.7
-     },
-     {
-      "hero": "Abaddon",
-      "picks": 47670,
-      "wr": 54.9
+      "picks": 33980,
+      "wr": 55.8
      },
      {
       "hero": "Nyx Assassin",
-      "picks": 29559,
-      "wr": 54.8
+      "picks": 29086,
+      "wr": 55.2
+     },
+     {
+      "hero": "Abaddon",
+      "picks": 46308,
+      "wr": 55.1
      },
      {
       "hero": "Beastmaster",
-      "picks": 22314,
-      "wr": 54.8
+      "picks": 21837,
+      "wr": 54.9
      },
      {
       "hero": "Dazzle",
-      "picks": 32903,
+      "picks": 31618,
       "wr": 54.7
      },
      {
       "hero": "Shadow Shaman",
-      "picks": 30391,
+      "picks": 29902,
       "wr": 53.0
      },
      {
       "hero": "Riki",
-      "picks": 29021,
-      "wr": 52.8
+      "picks": 27893,
+      "wr": 53.0
      },
      {
       "hero": "Grimstroke",
-      "picks": 35919,
+      "picks": 34448,
       "wr": 52.7
+     },
+     {
+      "hero": "Disruptor",
+      "picks": 31473,
+      "wr": 52.6
      },
      {
       "hero": "Wraith King",
-      "picks": 25797,
-      "wr": 52.7
-     },
-     {
-      "hero": "Faceless Void",
-      "picks": 29170,
-      "wr": 52.6
+      "picks": 25429,
+      "wr": 52.4
      }
     ],
     "high_popular": [
      {
       "hero": "Bex",
-      "picks": 94883,
-      "wr": 44.3
+      "picks": 117876,
+      "wr": 44.9
      },
      {
       "hero": "Pudge",
-      "picks": 82242,
+      "picks": 81428,
       "wr": 48.2
      },
      {
       "hero": "Rubick",
-      "picks": 68750,
+      "picks": 67232,
       "wr": 49.9
      },
      {
       "hero": "Monkey King",
-      "picks": 66657,
+      "picks": 65146,
       "wr": 52.2
      },
      {
       "hero": "Earthshaker",
-      "picks": 62851,
-      "wr": 52.3
+      "picks": 61735,
+      "wr": 52.2
      },
      {
       "hero": "Windranger",
-      "picks": 60659,
-      "wr": 51.1
+      "picks": 59456,
+      "wr": 51.0
      },
      {
       "hero": "Magnus",
-      "picks": 54434,
-      "wr": 50.3
+      "picks": 54046,
+      "wr": 50.2
      },
      {
       "hero": "Invoker",
-      "picks": 54139,
+      "picks": 53183,
       "wr": 50.1
      },
      {
       "hero": "Sand King",
-      "picks": 52731,
-      "wr": 51.9
+      "picks": 51436,
+      "wr": 52.1
      },
      {
       "hero": "Lion",
-      "picks": 52207,
+      "picks": 51106,
       "wr": 49.3
      }
     ]
    },
    "matches": [
     {
-     "league": "DreamLeague Season 30",
-     "radiant": "Team Liquid",
-     "dire": "1win",
-     "score": "36:10",
-     "winner": "Team Liquid",
-     "date": "2026-12-13"
+     "league": "EPL Masters 2026 ",
+     "radiant": "Legends Gaming",
+     "dire": "PuckChamp",
+     "score": "32:10",
+     "winner": "Legends Gaming",
+     "date": "2026-12-14"
+    },
+    {
+     "league": "PREMIER SERIES 2",
+     "radiant": "Team Spirit Academy",
+     "dire": "MODUS",
+     "score": "11:27",
+     "winner": "MODUS",
+     "date": "2026-12-14"
     },
     {
      "league": "EPL Masters 2026 ",
-     "radiant": "Inner Circle x Insanity",
-     "dire": "InterActive Philippines",
-     "score": "25:5",
-     "winner": "Inner Circle x Insanity",
-     "date": "2026-12-13"
+     "radiant": "Legends Gaming",
+     "dire": "PuckChamp",
+     "score": "22:40",
+     "winner": "PuckChamp",
+     "date": "2026-12-14"
     },
     {
-     "league": "DreamLeague Season 30",
-     "radiant": "Team Liquid",
-     "dire": "1win",
-     "score": "37:20",
-     "winner": "Team Liquid",
-     "date": "2026-12-13"
+     "league": "PREMIER SERIES 2",
+     "radiant": "Team Spirit Academy",
+     "dire": "MODUS",
+     "score": "18:30",
+     "winner": "MODUS",
+     "date": "2026-12-14"
     },
     {
      "league": "EPL Masters 2026 ",
-     "radiant": "?",
-     "dire": "Inner Circle x Insanity",
-     "score": "38:22",
-     "winner": "?",
-     "date": "2026-12-13"
+     "radiant": "Legends Gaming",
+     "dire": "PuckChamp",
+     "score": "29:21",
+     "winner": "Legends Gaming",
+     "date": "2026-12-14"
     },
     {
-     "league": "DreamLeague Season 30",
-     "radiant": "1win",
-     "dire": "Team Liquid",
-     "score": "33:27",
-     "winner": "1win",
-     "date": "2026-12-13"
+     "league": "PREMIER SERIES 2",
+     "radiant": "LVL UP",
+     "dire": "4Pirates",
+     "score": "18:40",
+     "winner": "4Pirates",
+     "date": "2026-12-14"
+    },
+    {
+     "league": "PREMIER SERIES 2",
+     "radiant": "LVL UP",
+     "dire": "4Pirates",
+     "score": "19:39",
+     "winner": "4Pirates",
+     "date": "2026-12-14"
     },
     {
      "league": "EPL Masters 2026 ",
      "radiant": "InterActive Philippines",
-     "dire": "Inner Circle x Insanity",
-     "score": "25:40",
-     "winner": "Inner Circle x Insanity",
-     "date": "2026-12-13"
+     "dire": "Red John",
+     "score": "34:16",
+     "winner": "InterActive Philippines",
+     "date": "2026-12-14"
+    },
+    {
+     "league": "PREMIER SERIES 2",
+     "radiant": "Team Synapse",
+     "dire": "4Pirates",
+     "score": "36:42",
+     "winner": "4Pirates",
+     "date": "2026-12-14"
     },
     {
      "league": "EPL Masters 2026 ",
-     "radiant": "Team Synapse",
-     "dire": "PuckChamp",
-     "score": "39:15",
-     "winner": "Team Synapse",
-     "date": "2026-12-12"
-    },
-    {
-     "league": "DreamLeague Season 30",
-     "radiant": "DO KONCA",
-     "dire": "1win",
-     "score": "20:33",
-     "winner": "1win",
-     "date": "2026-12-12"
-    },
-    {
-     "league": "EPL Masters 2026 ",
-     "radiant": "Team Synapse",
-     "dire": "PuckChamp",
-     "score": "40:20",
-     "winner": "Team Synapse",
-     "date": "2026-12-12"
-    },
-    {
-     "league": "DreamLeague Season 30",
-     "radiant": "DO KONCA",
-     "dire": "1win",
-     "score": "38:34",
-     "winner": "1win",
-     "date": "2026-12-12"
+     "radiant": "Red John",
+     "dire": "InterActive Philippines",
+     "score": "18:51",
+     "winner": "InterActive Philippines",
+     "date": "2026-12-14"
     }
    ],
    "players": {
@@ -515,7 +515,7 @@
      },
      {
       "rank": 3,
-      "name": "ElNiñoSexo",
+      "name": "PELUCHINISBACK EN KICK",
       "team": "NK"
      },
      {
@@ -530,64 +530,64 @@
      },
      {
       "rank": 6,
-      "name": "sanity is gone",
-      "team": "NALH"
-     },
-     {
-      "rank": 7,
-      "name": "kprtorogod",
-      "team": ""
-     },
-     {
-      "rank": 8,
       "name": "Karl",
       "team": "XG"
      },
      {
-      "rank": 9,
+      "rank": 7,
+      "name": "AlienManaBanana",
+      "team": ""
+     },
+     {
+      "rank": 8,
       "name": "asdfasd",
       "team": ""
      },
      {
+      "rank": 9,
+      "name": "bkpa",
+      "team": "lft"
+     },
+     {
       "rank": 10,
-      "name": "AlienManaBanana",
+      "name": "GGG",
       "team": ""
      }
     ],
     "se_asia": [
      {
       "rank": 1,
-      "name": "BEEBIE",
-      "team": ""
-     },
-     {
-      "rank": 2,
       "name": "Nevermine",
       "team": ""
      },
      {
+      "rank": 2,
+      "name": "BEEBIE",
+      "team": ""
+     },
+     {
       "rank": 3,
-      "name": "他爹",
+      "name": "工藤",
       "team": ""
      },
      {
       "rank": 4,
-      "name": "V",
+      "name": "他爹",
       "team": ""
      },
      {
       "rank": 5,
-      "name": "常遇春",
+      "name": "V",
       "team": ""
      },
      {
       "rank": 6,
-      "name": "英语达人程清泉",
+      "name": "常遇春",
       "team": ""
      },
      {
       "rank": 7,
-      "name": "工藤",
+      "name": "英语达人程清泉",
       "team": ""
      },
      {
@@ -597,13 +597,13 @@
      },
      {
       "rank": 9,
-      "name": "dbta2",
-      "team": "Dire"
+      "name": "SPACEMAN",
+      "team": ""
      },
      {
       "rank": 10,
-      "name": "Aronomi",
-      "team": ""
+      "name": "dbta2",
+      "team": "Dire"
      }
     ],
     "china": [
@@ -624,37 +624,37 @@
      },
      {
       "rank": 4,
-      "name": "妈的跟你们爆啦",
-      "team": ""
-     },
-     {
-      "rank": 5,
       "name": "saki",
       "team": ""
      },
      {
-      "rank": 6,
+      "rank": 5,
       "name": "tch.",
       "team": ""
      },
      {
-      "rank": 7,
+      "rank": 6,
       "name": "一眼万年只是我以为",
       "team": ""
      },
      {
-      "rank": 8,
+      "rank": 7,
       "name": "Se7en",
       "team": ""
      },
      {
+      "rank": 8,
+      "name": "患者Vincen",
+      "team": ""
+     },
+     {
       "rank": 9,
-      "name": "VST大炮",
+      "name": "Adolf.Skying",
       "team": ""
      },
      {
       "rank": 10,
-      "name": "患者Vincen",
+      "name": "CARROxx",
       "team": ""
      }
     ]
