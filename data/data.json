@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "generated": "2026-12-18T08:13:43Z",
+ "generated": "2026-12-19T07:53:04Z",
  "updated": {
-  "dota.teams": "2026-12-18T08:13:43Z",
-  "dota.meta": "2026-12-18T08:13:43Z",
-  "dota.matches": "2026-12-18T08:13:43Z",
-  "dota.players": "2026-12-18T08:13:43Z",
-  "cs.teams": "2026-12-18T08:13:43Z",
-  "dota.tournaments": "2026-12-18T08:13:43Z",
-  "cs.tournaments": "2026-12-18T08:13:43Z",
-  "valorant.tournaments": "2026-12-18T08:13:43Z",
-  "pubg.tournaments": "2026-12-18T08:13:43Z",
-  "fortnite.tournaments": "2026-12-18T08:13:43Z"
+  "dota.teams": "2026-12-19T07:53:04Z",
+  "dota.meta": "2026-12-19T07:53:04Z",
+  "dota.matches": "2026-12-19T07:53:04Z",
+  "dota.players": "2026-12-19T07:53:04Z",
+  "cs.teams": "2026-12-19T07:53:04Z",
+  "dota.tournaments": "2026-12-19T07:53:04Z",
+  "cs.tournaments": "2026-12-19T07:53:04Z",
+  "valorant.tournaments": "2026-12-19T07:53:04Z",
+  "pubg.tournaments": "2026-12-19T07:53:04Z",
+  "fortnite.tournaments": "2026-12-19T07:53:04Z"
  },
  "sources": {
   "dota.teams": {
@@ -164,12 +164,12 @@
     },
     {
      "rank": 12,
-     "name": "CyberHero",
-     "tag": "CyberHero",
-     "rating": 1252,
-     "wins": 63,
-     "losses": 47,
-     "last": "2026-12-17"
+     "name": "Yellow Submarine",
+     "tag": "YeS",
+     "rating": 1235,
+     "wins": 404,
+     "losses": 313,
+     "last": "2026-12-18"
     },
     {
      "rank": 13,
@@ -203,250 +203,250 @@
     "pro": [
      {
       "hero": "Windranger",
-      "picks": 71,
-      "bans": 19,
-      "wr": 43.7
-     },
-     {
-      "hero": "Magnus",
-      "picks": 53,
-      "bans": 57,
-      "wr": 50.9
-     },
-     {
-      "hero": "Void Spirit",
-      "picks": 53,
-      "bans": 34,
-      "wr": 56.6
+      "picks": 82,
+      "bans": 23,
+      "wr": 53.7
      },
      {
       "hero": "Witch Doctor",
-      "picks": 49,
-      "bans": 27,
-      "wr": 38.8
+      "picks": 60,
+      "bans": 25,
+      "wr": 43.3
+     },
+     {
+      "hero": "Void Spirit",
+      "picks": 60,
+      "bans": 49,
+      "wr": 56.7
      },
      {
       "hero": "Tiny",
-      "picks": 46,
-      "bans": 37,
-      "wr": 39.1
+      "picks": 59,
+      "bans": 44,
+      "wr": 39.0
+     },
+     {
+      "hero": "Magnus",
+      "picks": 56,
+      "bans": 67,
+      "wr": 53.6
      },
      {
       "hero": "Sand King",
-      "picks": 40,
-      "bans": 57,
-      "wr": 47.5
-     },
-     {
-      "hero": "Techies",
-      "picks": 40,
-      "bans": 19,
-      "wr": 62.5
-     },
-     {
-      "hero": "Shadow Demon",
-      "picks": 39,
-      "bans": 83,
-      "wr": 53.8
+      "picks": 47,
+      "bans": 54,
+      "wr": 51.1
      },
      {
       "hero": "Earthshaker",
-      "picks": 36,
-      "bans": 61,
-      "wr": 52.8
+      "picks": 46,
+      "bans": 69,
+      "wr": 56.5
      },
      {
-      "hero": "Warlock",
-      "picks": 34,
-      "bans": 13,
-      "wr": 55.9
+      "hero": "Techies",
+      "picks": 44,
+      "bans": 29,
+      "wr": 56.8
+     },
+     {
+      "hero": "Shadow Demon",
+      "picks": 42,
+      "bans": 100,
+      "wr": 54.8
+     },
+     {
+      "hero": "Rubick",
+      "picks": 39,
+      "bans": 14,
+      "wr": 51.3
      }
     ],
     "high_best": [
      {
       "hero": "Omniknight",
-      "picks": 29842,
+      "picks": 29725,
       "wr": 56.0
      },
      {
       "hero": "Abaddon",
-      "picks": 38844,
+      "picks": 38084,
       "wr": 55.9
      },
      {
       "hero": "Nyx Assassin",
-      "picks": 26047,
-      "wr": 55.4
-     },
-     {
-      "hero": "Beastmaster",
-      "picks": 19275,
+      "picks": 26148,
       "wr": 55.1
      },
      {
+      "hero": "Beastmaster",
+      "picks": 19540,
+      "wr": 54.9
+     },
+     {
       "hero": "Dazzle",
-      "picks": 26549,
-      "wr": 54.4
+      "picks": 26231,
+      "wr": 54.5
      },
      {
       "hero": "Grimstroke",
-      "picks": 28614,
-      "wr": 53.0
-     },
-     {
-      "hero": "Shadow Shaman",
-      "picks": 26453,
-      "wr": 52.9
-     },
-     {
-      "hero": "Night Stalker",
-      "picks": 19575,
-      "wr": 52.8
+      "picks": 28055,
+      "wr": 53.1
      },
      {
       "hero": "Disruptor",
-      "picks": 27263,
+      "picks": 27063,
+      "wr": 52.8
+     },
+     {
+      "hero": "Shadow Shaman",
+      "picks": 26221,
       "wr": 52.7
      },
      {
       "hero": "Riki",
-      "picks": 22520,
-      "wr": 52.7
+      "picks": 21710,
+      "wr": 52.6
+     },
+     {
+      "hero": "Earthshaker",
+      "picks": 54073,
+      "wr": 52.4
      }
     ],
     "high_popular": [
      {
       "hero": "Bex",
-      "picks": 131399,
-      "wr": 47.0
+      "picks": 124014,
+      "wr": 47.3
      },
      {
       "hero": "Pudge",
-      "picks": 71754,
+      "picks": 70886,
       "wr": 48.0
      },
      {
       "hero": "Rubick",
-      "picks": 57482,
-      "wr": 49.6
-     },
-     {
-      "hero": "Monkey King",
-      "picks": 55055,
-      "wr": 52.5
+      "picks": 56803,
+      "wr": 49.4
      },
      {
       "hero": "Earthshaker",
-      "picks": 54596,
-      "wr": 52.3
+      "picks": 54073,
+      "wr": 52.4
+     },
+     {
+      "hero": "Monkey King",
+      "picks": 54050,
+      "wr": 52.4
      },
      {
       "hero": "Windranger",
-      "picks": 52263,
+      "picks": 51893,
       "wr": 51.2
      },
      {
       "hero": "Magnus",
-      "picks": 48667,
+      "picks": 48231,
       "wr": 49.8
      },
      {
       "hero": "Invoker",
-      "picks": 47315,
-      "wr": 50.1
+      "picks": 47007,
+      "wr": 50.0
+     },
+     {
+      "hero": "Void Spirit",
+      "picks": 46618,
+      "wr": 50.7
      },
      {
       "hero": "Sand King",
-      "picks": 44579,
-      "wr": 52.1
-     },
-     {
-      "hero": "Lion",
-      "picks": 44291,
-      "wr": 49.1
+      "picks": 44259,
+      "wr": 52.2
      }
     ]
    },
    "matches": [
     {
      "league": "IESF World Esports Championship 2026",
-     "radiant": "New Zealand",
-     "dire": "North Macedonia",
-     "score": "3:23",
-     "winner": "North Macedonia",
-     "date": "2026-12-18"
-    },
-    {
-     "league": "IESF World Esports Championship 2026",
-     "radiant": "Belarus",
-     "dire": "New Zealand",
-     "score": "59:16",
+     "radiant": "Mongolia",
+     "dire": "Belarus",
+     "score": "18:31",
      "winner": "Belarus",
-     "date": "2026-12-18"
+     "date": "2026-12-19"
     },
     {
      "league": "IESF World Esports Championship 2026",
-     "radiant": "South Africa",
-     "dire": "Greece",
-     "score": "12:44",
-     "winner": "Greece",
-     "date": "2026-12-18"
-    },
-    {
-     "league": "IESF World Esports Championship 2026",
-     "radiant": "New Zealand",
-     "dire": "Chile",
-     "score": "50:22",
-     "winner": "New Zealand",
-     "date": "2026-12-18"
-    },
-    {
-     "league": "IESF World Esports Championship 2026",
-     "radiant": "Kazakhstan",
+     "radiant": "Indonesia",
      "dire": "North Macedonia",
-     "score": "41:26",
-     "winner": "Kazakhstan",
-     "date": "2026-12-18"
+     "score": "47:13",
+     "winner": "Indonesia",
+     "date": "2026-12-19"
     },
     {
      "league": "IESF World Esports Championship 2026",
      "radiant": "Mongolia",
-     "dire": "Venezuela",
-     "score": "59:17",
+     "dire": "Belarus",
+     "score": "19:18",
      "winner": "Mongolia",
-     "date": "2026-12-18"
+     "date": "2026-12-19"
     },
     {
      "league": "IESF World Esports Championship 2026",
-     "radiant": "Egypt",
+     "radiant": "North Macedonia",
      "dire": "Indonesia",
-     "score": "11:51",
+     "score": "11:27",
      "winner": "Indonesia",
+     "date": "2026-12-19"
+    },
+    {
+     "league": "IESF World Esports Championship 2026",
+     "radiant": "Mongolia",
+     "dire": "Belarus",
+     "score": "6:27",
+     "winner": "Belarus",
+     "date": "2026-12-19"
+    },
+    {
+     "league": "1win Streamers League #4",
+     "radiant": "zxcursed Team",
+     "dire": "avice Team",
+     "score": "25:46",
+     "winner": "avice Team",
+     "date": "2026-12-19"
+    },
+    {
+     "league": "1win Streamers League #4",
+     "radiant": "zxcursed Team",
+     "dire": "avice Team",
+     "score": "29:43",
+     "winner": "avice Team",
+     "date": "2026-12-19"
+    },
+    {
+     "league": "EPL Masters 2026 ",
+     "radiant": "Zero Tenacity",
+     "dire": "Team Lynx",
+     "score": "38:23",
+     "winner": "Zero Tenacity",
+     "date": "2026-12-18"
+    },
+    {
+     "league": "1win Streamers League #4",
+     "radiant": "zxcursed Team",
+     "dire": "avice Team",
+     "score": "57:43",
+     "winner": "zxcursed Team",
      "date": "2026-12-18"
     },
     {
      "league": "EPL Masters 2026 ",
-     "radiant": "PuckChamp",
-     "dire": "Yellow Submarine",
-     "score": "5:31",
-     "winner": "Yellow Submarine",
-     "date": "2026-12-17"
-    },
-    {
-     "league": "PREMIER SERIES 2",
-     "radiant": "Monaspa",
-     "dire": "MODUS",
-     "score": "11:48",
-     "winner": "MODUS",
-     "date": "2026-12-17"
-    },
-    {
-     "league": "EPL Masters 2026 ",
-     "radiant": "Yellow Submarine",
-     "dire": "PuckChamp",
-     "score": "42:18",
-     "winner": "Yellow Submarine",
-     "date": "2026-12-17"
+     "radiant": "Zero Tenacity",
+     "dire": "Team Lynx",
+     "score": "12:33",
+     "winner": "Team Lynx",
+     "date": "2026-12-18"
     }
    ],
    "players": {
@@ -477,14 +477,14 @@
       "team": "1win"
      },
      {
-      "rank": 6,
-      "name": "bzm",
-      "team": "1win"
+      "rank": 5,
+      "name": "Niku",
+      "team": "NAVI"
      },
      {
       "rank": 7,
-      "name": "Niku",
-      "team": "NAVI"
+      "name": "bzm",
+      "team": "1win"
      },
      {
       "rank": 8,
@@ -493,12 +493,12 @@
      },
      {
       "rank": 9,
-      "name": "lol",
+      "name": "Nightfall",
       "team": ""
      },
      {
       "rank": 10,
-      "name": "Nightfall",
+      "name": "lol",
       "team": ""
      }
     ],
@@ -520,37 +520,37 @@
      },
      {
       "rank": 4,
-      "name": "Gabriel",
-      "team": ""
-     },
-     {
-      "rank": 5,
-      "name": "CanadianSerge",
-      "team": ""
-     },
-     {
-      "rank": 6,
       "name": "Karl",
       "team": "XG"
      },
      {
-      "rank": 7,
+      "rank": 5,
+      "name": "asdfasd",
+      "team": ""
+     },
+     {
+      "rank": 6,
       "name": "AlienManaBanana",
       "team": ""
      },
      {
+      "rank": 7,
+      "name": "CanadianSerge",
+      "team": ""
+     },
+     {
       "rank": 8,
+      "name": "- -",
+      "team": ""
+     },
+     {
+      "rank": 9,
       "name": "bkpa",
       "team": "lft"
      },
      {
-      "rank": 9,
-      "name": "GGG",
-      "team": ""
-     },
-     {
       "rank": 10,
-      "name": "asdfasd",
+      "name": "GGG",
       "team": ""
      }
     ],
@@ -562,17 +562,17 @@
      },
      {
       "rank": 2,
-      "name": "SB.hlg",
+      "name": "常遇春",
       "team": ""
      },
      {
       "rank": 3,
-      "name": "工藤",
+      "name": "SPACEMAN",
       "team": ""
      },
      {
       "rank": 4,
-      "name": "常遇春",
+      "name": "工藤",
       "team": ""
      },
      {
@@ -587,22 +587,22 @@
      },
      {
       "rank": 7,
-      "name": "SPACEMAN",
-      "team": ""
-     },
-     {
-      "rank": 8,
-      "name": "bzs",
-      "team": ""
-     },
-     {
-      "rank": 9,
       "name": "Aronomi",
       "team": ""
      },
      {
-      "rank": 10,
+      "rank": 8,
       "name": "MegaHeat",
+      "team": ""
+     },
+     {
+      "rank": 9,
+      "name": "Ludia",
+      "team": ""
+     },
+     {
+      "rank": 10,
+      "name": "123",
       "team": ""
      }
     ],
@@ -654,7 +654,7 @@
      },
      {
       "rank": 10,
-      "name": "艺铭休闲娱乐洗脚城",
+      "name": "手镯33",
       "team": ""
      }
     ]
