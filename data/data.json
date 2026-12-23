@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "generated": "2026-12-22T08:52:15Z",
+ "generated": "2026-12-23T08:46:14Z",
  "updated": {
-  "dota.teams": "2026-12-22T08:52:15Z",
-  "dota.meta": "2026-12-22T08:52:15Z",
-  "dota.matches": "2026-12-22T08:52:15Z",
-  "dota.players": "2026-12-22T08:52:15Z",
-  "cs.teams": "2026-12-22T08:52:15Z",
-  "dota.tournaments": "2026-12-22T08:52:15Z",
-  "cs.tournaments": "2026-12-22T08:52:15Z",
-  "valorant.tournaments": "2026-12-22T08:52:15Z",
-  "pubg.tournaments": "2026-12-22T08:52:15Z",
-  "fortnite.tournaments": "2026-12-22T08:52:15Z"
+  "dota.teams": "2026-12-23T08:46:14Z",
+  "dota.meta": "2026-12-23T08:46:14Z",
+  "dota.matches": "2026-12-23T08:46:14Z",
+  "dota.players": "2026-12-23T08:46:14Z",
+  "cs.teams": "2026-12-23T08:46:14Z",
+  "dota.tournaments": "2026-12-23T08:46:14Z",
+  "cs.tournaments": "2026-12-23T08:46:14Z",
+  "valorant.tournaments": "2026-12-23T08:46:14Z",
+  "pubg.tournaments": "2026-12-23T08:46:14Z",
+  "fortnite.tournaments": "2026-12-23T08:46:14Z"
  },
  "sources": {
   "dota.teams": {
@@ -139,10 +139,10 @@
      "rank": 9,
      "name": "Yellow Submarine",
      "tag": "YeS",
-     "rating": 1265,
-     "wins": 414,
+     "rating": 1283,
+     "wins": 418,
      "losses": 316,
-     "last": "2026-12-21"
+     "last": "2026-12-22"
     },
     {
      "rank": 10,
@@ -203,250 +203,250 @@
     "pro": [
      {
       "hero": "Windranger",
-      "picks": 116,
+      "picks": 112,
       "bans": 35,
-      "wr": 61.2
+      "wr": 63.4
      },
      {
       "hero": "Void Spirit",
-      "picks": 87,
-      "bans": 89,
-      "wr": 58.6
+      "picks": 91,
+      "bans": 95,
+      "wr": 57.1
      },
      {
       "hero": "Tiny",
-      "picks": 83,
-      "bans": 66,
-      "wr": 45.8
-     },
-     {
-      "hero": "Sand King",
-      "picks": 73,
-      "bans": 83,
-      "wr": 50.7
+      "picks": 80,
+      "bans": 69,
+      "wr": 45.0
      },
      {
       "hero": "Witch Doctor",
+      "picks": 76,
+      "bans": 35,
+      "wr": 42.1
+     },
+     {
+      "hero": "Sand King",
       "picks": 72,
-      "bans": 38,
-      "wr": 44.4
+      "bans": 80,
+      "wr": 47.2
      },
      {
       "hero": "Magnus",
-      "picks": 70,
+      "picks": 69,
       "bans": 94,
-      "wr": 42.9
+      "wr": 43.5
      },
      {
       "hero": "Earthshaker",
-      "picks": 68,
-      "bans": 88,
-      "wr": 52.9
+      "picks": 67,
+      "bans": 85,
+      "wr": 56.7
      },
      {
-      "hero": "Techies",
-      "picks": 64,
-      "bans": 54,
-      "wr": 48.4
+      "hero": "Grimstroke",
+      "picks": 65,
+      "bans": 30,
+      "wr": 53.8
      },
      {
       "hero": "Ring Master",
-      "picks": 63,
-      "bans": 18,
-      "wr": 49.2
+      "picks": 64,
+      "bans": 17,
+      "wr": 51.6
      },
      {
       "hero": "Shadow Demon",
-      "picks": 62,
-      "bans": 151,
-      "wr": 64.5
+      "picks": 63,
+      "bans": 148,
+      "wr": 65.1
      }
     ],
     "high_best": [
      {
       "hero": "Omniknight",
-      "picks": 32888,
+      "picks": 34019,
       "wr": 56.0
      },
      {
       "hero": "Abaddon",
-      "picks": 39921,
-      "wr": 55.6
+      "picks": 40658,
+      "wr": 55.4
      },
      {
       "hero": "Dazzle",
-      "picks": 27030,
+      "picks": 27491,
       "wr": 54.8
      },
      {
       "hero": "Nyx Assassin",
-      "picks": 27168,
-      "wr": 54.7
+      "picks": 27517,
+      "wr": 54.5
      },
      {
       "hero": "Beastmaster",
-      "picks": 23275,
-      "wr": 54.7
-     },
-     {
-      "hero": "Grimstroke",
-      "picks": 29595,
-      "wr": 53.0
+      "picks": 24719,
+      "wr": 54.5
      },
      {
       "hero": "Disruptor",
-      "picks": 28909,
+      "picks": 29411,
+      "wr": 52.8
+     },
+     {
+      "hero": "Grimstroke",
+      "picks": 29978,
       "wr": 52.7
      },
      {
       "hero": "Shadow Shaman",
-      "picks": 27179,
-      "wr": 52.6
+      "picks": 27664,
+      "wr": 52.7
      },
      {
       "hero": "Sven",
-      "picks": 36362,
+      "picks": 37093,
       "wr": 52.5
      },
      {
-      "hero": "Earthshaker",
-      "picks": 56860,
-      "wr": 52.4
+      "hero": "Riki",
+      "picks": 21280,
+      "wr": 52.5
      }
     ],
     "high_popular": [
      {
       "hero": "Bex",
-      "picks": 115782,
-      "wr": 47.7
+      "picks": 114402,
+      "wr": 48.0
      },
      {
       "hero": "Pudge",
-      "picks": 73866,
+      "picks": 74783,
       "wr": 48.0
      },
      {
       "hero": "Rubick",
-      "picks": 59538,
-      "wr": 49.6
-     },
-     {
-      "hero": "Earthshaker",
-      "picks": 56860,
-      "wr": 52.4
-     },
-     {
-      "hero": "Windranger",
-      "picks": 55453,
-      "wr": 51.2
-     },
-     {
-      "hero": "Monkey King",
-      "picks": 55436,
-      "wr": 52.2
-     },
-     {
-      "hero": "Void Spirit",
-      "picks": 55433,
-      "wr": 50.2
-     },
-     {
-      "hero": "Magnus",
-      "picks": 50260,
-      "wr": 49.8
-     },
-     {
-      "hero": "Invoker",
-      "picks": 48781,
+      "picks": 60634,
       "wr": 49.5
      },
      {
+      "hero": "Void Spirit",
+      "picks": 58024,
+      "wr": 50.3
+     },
+     {
+      "hero": "Earthshaker",
+      "picks": 57864,
+      "wr": 52.3
+     },
+     {
+      "hero": "Windranger",
+      "picks": 56653,
+      "wr": 51.4
+     },
+     {
+      "hero": "Monkey King",
+      "picks": 56114,
+      "wr": 52.1
+     },
+     {
+      "hero": "Magnus",
+      "picks": 50792,
+      "wr": 49.6
+     },
+     {
+      "hero": "Invoker",
+      "picks": 49378,
+      "wr": 49.3
+     },
+     {
       "hero": "Sand King",
-      "picks": 46325,
+      "picks": 46942,
       "wr": 52.1
      }
     ]
    },
    "matches": [
     {
-     "league": "EPL Masters 2026 ",
-     "radiant": "Inner Circle x Insanity",
-     "dire": "Team Spirit Academy",
-     "score": "39:25",
-     "winner": "Inner Circle x Insanity",
-     "date": "2026-12-21"
+     "league": "WINLINE Star Series Season 5",
+     "radiant": "Stray Club",
+     "dire": "Stariy_Bog Club",
+     "score": "19:36",
+     "winner": "Stariy_Bog Club",
+     "date": "2026-12-22"
     },
     {
-     "league": "1win Streamers League #4",
-     "radiant": "lizok_ssk Team",
-     "dire": "avice Team",
-     "score": "27:31",
-     "winner": "avice Team",
-     "date": "2026-12-21"
-    },
-    {
-     "league": "EPL Masters 2026 ",
-     "radiant": "Team Spirit Academy",
-     "dire": "Inner Circle x Insanity",
-     "score": "28:21",
-     "winner": "Team Spirit Academy",
-     "date": "2026-12-21"
-    },
-    {
-     "league": "1win Streamers League #4",
-     "radiant": "lizok_ssk Team",
-     "dire": "avice Team",
-     "score": "17:31",
-     "winner": "avice Team",
-     "date": "2026-12-21"
-    },
-    {
-     "league": "1win Streamers League #4",
-     "radiant": "Stray228 Team",
-     "dire": "gpk Team",
-     "score": "30:45",
-     "winner": "gpk Team",
-     "date": "2026-12-21"
+     "league": "WINLINE Star Series Season 5",
+     "radiant": "Stariy_Bog Club",
+     "dire": "Stray Club",
+     "score": "47:44",
+     "winner": "Stariy_Bog Club",
+     "date": "2026-12-22"
     },
     {
      "league": "EPL Masters 2026 ",
-     "radiant": "Inner Circle x Insanity",
-     "dire": "Team Spirit Academy",
-     "score": "28:12",
-     "winner": "Inner Circle x Insanity",
-     "date": "2026-12-21"
+     "radiant": "Zero Tenacity",
+     "dire": "V",
+     "score": "23:26",
+     "winner": "V",
+     "date": "2026-12-22"
+    },
+    {
+     "league": "EPL Masters 2026 ",
+     "radiant": "V",
+     "dire": "Zero Tenacity",
+     "score": "34:25",
+     "winner": "V",
+     "date": "2026-12-22"
     },
     {
      "league": "WINLINE Star Series Season 5",
      "radiant": "Rostik Club",
-     "dire": "Daxak Club",
-     "score": "19:58",
-     "winner": "Daxak Club",
-     "date": "2026-12-21"
+     "dire": "NS Club",
+     "score": "29:47",
+     "winner": "NS Club",
+     "date": "2026-12-22"
     },
     {
      "league": "1win Streamers League #4",
      "radiant": "Stray228 Team",
      "dire": "gpk Team",
-     "score": "19:30",
-     "winner": "gpk Team",
-     "date": "2026-12-21"
+     "score": "27:9",
+     "winner": "Stray228 Team",
+     "date": "2026-12-22"
+    },
+    {
+     "league": "WINLINE Star Series Season 5",
+     "radiant": "Rostik Club",
+     "dire": "NS Club",
+     "score": "42:24",
+     "winner": "Rostik Club",
+     "date": "2026-12-22"
     },
     {
      "league": "1win Streamers League #4",
-     "radiant": "lizok_ssk Team",
-     "dire": "stariy_bog Team",
-     "score": "63:25",
-     "winner": "lizok_ssk Team",
-     "date": "2026-12-21"
+     "radiant": "gpk Team",
+     "dire": "Stray228 Team",
+     "score": "23:46",
+     "winner": "Stray228 Team",
+     "date": "2026-12-22"
     },
     {
-     "league": "EPL Masters 2026 ",
-     "radiant": "Yellow Submarine",
-     "dire": "MODUS",
-     "score": "25:8",
-     "winner": "Yellow Submarine",
-     "date": "2026-12-21"
+     "league": "PREMIER SERIES 2",
+     "radiant": "LVL UP",
+     "dire": "Zero Tenacity",
+     "score": "9:30",
+     "winner": "Zero Tenacity",
+     "date": "2026-12-22"
+    },
+    {
+     "league": "1win Streamers League #4",
+     "radiant": "Stray228 Team",
+     "dire": "gpk Team",
+     "score": "35:10",
+     "winner": "Stray228 Team",
+     "date": "2026-12-22"
     }
    ],
    "players": {
@@ -468,23 +468,23 @@
      },
      {
       "rank": 4,
+      "name": "Niku",
+      "team": "NAVI"
+     },
+     {
+      "rank": 5,
       "name": "DM",
       "team": ""
      },
      {
-      "rank": 5,
+      "rank": 6,
       "name": "Pure",
       "team": "1win"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "name": "bzm",
       "team": "1win"
-     },
-     {
-      "rank": 7,
-      "name": "Niku",
-      "team": "NAVI"
      },
      {
       "rank": 8,
@@ -550,14 +550,14 @@
      },
      {
       "rank": 10,
-      "name": "AlienManaBanana",
-      "team": ""
+      "name": "End",
+      "team": "Compromise"
      }
     ],
     "se_asia": [
      {
       "rank": 1,
-      "name": "SPACEMAN",
+      "name": "η Cassiopeiae",
       "team": ""
      },
      {
@@ -567,13 +567,13 @@
      },
      {
       "rank": 3,
-      "name": "η Cassiopeiae",
+      "name": "SPACEMAN",
       "team": ""
      },
      {
       "rank": 4,
-      "name": "dbta2",
-      "team": "Dire"
+      "name": "-",
+      "team": ""
      },
      {
       "rank": 5,
@@ -582,39 +582,39 @@
      },
      {
       "rank": 6,
-      "name": "-",
-      "team": ""
+      "name": "dbta2",
+      "team": "Dire"
      },
      {
       "rank": 7,
-      "name": "Аквамен",
+      "name": "MamangDaya",
       "team": ""
      },
      {
       "rank": 8,
-      "name": "Yona",
-      "team": "WS"
+      "name": "菁",
+      "team": ""
      },
      {
       "rank": 9,
-      "name": "Mo0n.月亮",
+      "name": "Tokyo",
       "team": ""
      },
      {
       "rank": 10,
-      "name": "菁",
+      "name": "Аквамен",
       "team": ""
      }
     ],
     "china": [
      {
       "rank": 1,
-      "name": "雁荡超神姝",
+      "name": "Jie",
       "team": ""
      },
      {
       "rank": 2,
-      "name": "Jie",
+      "name": "雁荡超神姝",
       "team": ""
      },
      {
@@ -629,12 +629,12 @@
      },
      {
       "rank": 5,
-      "name": "tch.",
+      "name": "一眼万年只是我以为",
       "team": ""
      },
      {
       "rank": 6,
-      "name": "一眼万年只是我以为",
+      "name": "手镯33",
       "team": ""
      },
      {
@@ -649,12 +649,12 @@
      },
      {
       "rank": 9,
-      "name": "手镯33",
+      "name": "benzema",
       "team": ""
      },
      {
-      "rank": 9,
-      "name": "benzema",
+      "rank": 10,
+      "name": "野心家",
       "team": ""
      }
     ]
