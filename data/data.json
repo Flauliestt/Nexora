@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-23T08:46:14Z",
+ "generated": "2026-12-24T08:50:24Z",
  "updated": {
-  "dota.teams": "2026-12-23T08:46:14Z",
-  "dota.meta": "2026-12-23T08:46:14Z",
-  "dota.matches": "2026-12-23T08:46:14Z",
-  "dota.players": "2026-12-23T08:46:14Z",
-  "cs.teams": "2026-12-23T08:46:14Z",
+  "dota.teams": "2026-12-24T08:50:24Z",
+  "dota.meta": "2026-12-24T08:50:24Z",
+  "dota.matches": "2026-12-24T08:50:24Z",
+  "dota.players": "2026-12-24T08:50:24Z",
+  "cs.teams": "2026-12-24T08:50:24Z",
   "dota.tournaments": "2026-12-23T08:46:14Z",
   "cs.tournaments": "2026-12-23T08:46:14Z",
   "valorant.tournaments": "2026-12-23T08:46:14Z",
@@ -40,24 +40,24 @@
    "note": "нет секрета PUBG_API_KEY"
   },
   "dota.tournaments": {
-   "ok": true,
-   "n": 22
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; Tier_1_Tournaments: HTTP 429 (liquipedia.net/dota2/api.php); Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Tier_2_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены"
   },
   "cs.tournaments": {
-   "ok": true,
-   "n": 22
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
   },
   "valorant.tournaments": {
-   "ok": true,
-   "n": 19
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
   },
   "pubg.tournaments": {
-   "ok": true,
-   "n": 12
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
   },
   "fortnite.tournaments": {
-   "ok": true,
-   "n": 12
+   "ok": false,
+   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
   }
  },
  "games": {
@@ -139,10 +139,10 @@
      "rank": 9,
      "name": "Yellow Submarine",
      "tag": "YeS",
-     "rating": 1283,
-     "wins": 418,
+     "rating": 1293,
+     "wins": 420,
      "losses": 316,
-     "last": "2026-12-22"
+     "last": "2026-12-23"
     },
     {
      "rank": 10,
@@ -203,166 +203,166 @@
     "pro": [
      {
       "hero": "Windranger",
-      "picks": 112,
-      "bans": 35,
-      "wr": 63.4
+      "picks": 101,
+      "bans": 38,
+      "wr": 60.4
      },
      {
       "hero": "Void Spirit",
-      "picks": 91,
-      "bans": 95,
-      "wr": 57.1
+      "picks": 84,
+      "bans": 87,
+      "wr": 54.8
      },
      {
       "hero": "Tiny",
-      "picks": 80,
-      "bans": 69,
-      "wr": 45.0
-     },
-     {
-      "hero": "Witch Doctor",
-      "picks": 76,
-      "bans": 35,
-      "wr": 42.1
+      "picks": 79,
+      "bans": 55,
+      "wr": 49.4
      },
      {
       "hero": "Sand King",
-      "picks": 72,
-      "bans": 80,
-      "wr": 47.2
+      "picks": 73,
+      "bans": 71,
+      "wr": 46.6
      },
      {
-      "hero": "Magnus",
-      "picks": 69,
-      "bans": 94,
-      "wr": 43.5
-     },
-     {
-      "hero": "Earthshaker",
-      "picks": 67,
-      "bans": 85,
-      "wr": 56.7
+      "hero": "Witch Doctor",
+      "picks": 73,
+      "bans": 30,
+      "wr": 46.6
      },
      {
       "hero": "Grimstroke",
-      "picks": 65,
-      "bans": 30,
-      "wr": 53.8
+      "picks": 67,
+      "bans": 28,
+      "wr": 50.7
      },
      {
       "hero": "Ring Master",
-      "picks": 64,
-      "bans": 17,
-      "wr": 51.6
+      "picks": 65,
+      "bans": 14,
+      "wr": 55.4
      },
      {
-      "hero": "Shadow Demon",
+      "hero": "Magnus",
       "picks": 63,
-      "bans": 148,
-      "wr": 65.1
+      "bans": 84,
+      "wr": 44.4
+     },
+     {
+      "hero": "Earthshaker",
+      "picks": 60,
+      "bans": 76,
+      "wr": 56.7
+     },
+     {
+      "hero": "Dark Willow",
+      "picks": 60,
+      "bans": 20,
+      "wr": 40.0
      }
     ],
     "high_best": [
      {
       "hero": "Omniknight",
-      "picks": 34019,
-      "wr": 56.0
+      "picks": 35052,
+      "wr": 55.8
      },
      {
       "hero": "Abaddon",
-      "picks": 40658,
+      "picks": 41425,
       "wr": 55.4
      },
      {
       "hero": "Dazzle",
-      "picks": 27491,
-      "wr": 54.8
+      "picks": 27741,
+      "wr": 55.0
      },
      {
       "hero": "Nyx Assassin",
-      "picks": 27517,
-      "wr": 54.5
+      "picks": 27800,
+      "wr": 54.4
      },
      {
       "hero": "Beastmaster",
-      "picks": 24719,
-      "wr": 54.5
-     },
-     {
-      "hero": "Disruptor",
-      "picks": 29411,
-      "wr": 52.8
-     },
-     {
-      "hero": "Grimstroke",
-      "picks": 29978,
-      "wr": 52.7
+      "picks": 26382,
+      "wr": 54.4
      },
      {
       "hero": "Shadow Shaman",
-      "picks": 27664,
+      "picks": 28063,
+      "wr": 52.7
+     },
+     {
+      "hero": "Riki",
+      "picks": 21355,
       "wr": 52.7
      },
      {
       "hero": "Sven",
-      "picks": 37093,
+      "picks": 38096,
+      "wr": 52.6
+     },
+     {
+      "hero": "Grimstroke",
+      "picks": 30543,
       "wr": 52.5
      },
      {
-      "hero": "Riki",
-      "picks": 21280,
+      "hero": "Disruptor",
+      "picks": 29849,
       "wr": 52.5
      }
     ],
     "high_popular": [
      {
       "hero": "Bex",
-      "picks": 114402,
-      "wr": 48.0
+      "picks": 113219,
+      "wr": 48.1
      },
      {
       "hero": "Pudge",
-      "picks": 74783,
-      "wr": 48.0
+      "picks": 76064,
+      "wr": 47.8
      },
      {
       "hero": "Rubick",
-      "picks": 60634,
-      "wr": 49.5
+      "picks": 61756,
+      "wr": 49.4
      },
      {
       "hero": "Void Spirit",
-      "picks": 58024,
-      "wr": 50.3
+      "picks": 60286,
+      "wr": 50.1
      },
      {
       "hero": "Earthshaker",
-      "picks": 57864,
-      "wr": 52.3
+      "picks": 58843,
+      "wr": 52.2
      },
      {
       "hero": "Windranger",
-      "picks": 56653,
+      "picks": 57736,
       "wr": 51.4
      },
      {
       "hero": "Monkey King",
-      "picks": 56114,
-      "wr": 52.1
+      "picks": 56693,
+      "wr": 52.0
      },
      {
       "hero": "Magnus",
-      "picks": 50792,
-      "wr": 49.6
+      "picks": 51661,
+      "wr": 49.7
      },
      {
       "hero": "Invoker",
-      "picks": 49378,
-      "wr": 49.3
+      "picks": 49887,
+      "wr": 49.4
      },
      {
       "hero": "Sand King",
-      "picks": 46942,
+      "picks": 47537,
       "wr": 52.1
      }
     ]
@@ -370,83 +370,83 @@
    "matches": [
     {
      "league": "WINLINE Star Series Season 5",
+     "radiant": "Rostikfacekid Club",
+     "dire": "Stray Club",
+     "score": "49:39",
+     "winner": "Rostikfacekid Club",
+     "date": "2026-12-23"
+    },
+    {
+     "league": "WINLINE Star Series Season 5",
      "radiant": "Stray Club",
-     "dire": "Stariy_Bog Club",
-     "score": "19:36",
-     "winner": "Stariy_Bog Club",
-     "date": "2026-12-22"
+     "dire": "Rostikfacekid Club",
+     "score": "28:45",
+     "winner": "Rostikfacekid Club",
+     "date": "2026-12-23"
+    },
+    {
+     "league": "WINLINE Star Series Season 5",
+     "radiant": "Rostik Club",
+     "dire": "Cooman Club",
+     "score": "37:33",
+     "winner": "Rostik Club",
+     "date": "2026-12-23"
+    },
+    {
+     "league": "WINLINE Star Series Season 5",
+     "radiant": "Rostikfacekid Club",
+     "dire": "Stray Club",
+     "score": "22:45",
+     "winner": "Stray Club",
+     "date": "2026-12-23"
+    },
+    {
+     "league": "WINLINE Star Series Season 5",
+     "radiant": "Rostik Club",
+     "dire": "Cooman Club",
+     "score": "44:39",
+     "winner": "Rostik Club",
+     "date": "2026-12-23"
     },
     {
      "league": "WINLINE Star Series Season 5",
      "radiant": "Stariy_Bog Club",
-     "dire": "Stray Club",
-     "score": "47:44",
+     "dire": "gpk Club",
+     "score": "25:16",
      "winner": "Stariy_Bog Club",
-     "date": "2026-12-22"
-    },
-    {
-     "league": "EPL Masters 2026 ",
-     "radiant": "Zero Tenacity",
-     "dire": "V",
-     "score": "23:26",
-     "winner": "V",
-     "date": "2026-12-22"
-    },
-    {
-     "league": "EPL Masters 2026 ",
-     "radiant": "V",
-     "dire": "Zero Tenacity",
-     "score": "34:25",
-     "winner": "V",
-     "date": "2026-12-22"
+     "date": "2026-12-23"
     },
     {
      "league": "WINLINE Star Series Season 5",
-     "radiant": "Rostik Club",
-     "dire": "NS Club",
-     "score": "29:47",
-     "winner": "NS Club",
-     "date": "2026-12-22"
-    },
-    {
-     "league": "1win Streamers League #4",
-     "radiant": "Stray228 Team",
-     "dire": "gpk Team",
-     "score": "27:9",
-     "winner": "Stray228 Team",
-     "date": "2026-12-22"
-    },
-    {
-     "league": "WINLINE Star Series Season 5",
-     "radiant": "Rostik Club",
-     "dire": "NS Club",
-     "score": "42:24",
-     "winner": "Rostik Club",
-     "date": "2026-12-22"
-    },
-    {
-     "league": "1win Streamers League #4",
-     "radiant": "gpk Team",
-     "dire": "Stray228 Team",
-     "score": "23:46",
-     "winner": "Stray228 Team",
-     "date": "2026-12-22"
+     "radiant": "Recrent Club",
+     "dire": "Rostikfacekid Club",
+     "score": "56:40",
+     "winner": "Recrent Club",
+     "date": "2026-12-23"
     },
     {
      "league": "PREMIER SERIES 2",
-     "radiant": "LVL UP",
-     "dire": "Zero Tenacity",
-     "score": "9:30",
+     "radiant": "Zero Tenacity",
+     "dire": "MODUS",
+     "score": "32:10",
      "winner": "Zero Tenacity",
-     "date": "2026-12-22"
+     "date": "2026-12-23"
     },
     {
-     "league": "1win Streamers League #4",
-     "radiant": "Stray228 Team",
-     "dire": "gpk Team",
-     "score": "35:10",
-     "winner": "Stray228 Team",
-     "date": "2026-12-22"
+     "league": "WINLINE Star Series Season 5",
+     "radiant": "gpk Club",
+     "dire": "Stariy_Bog Club",
+     "score": "22:30",
+     "winner": "Stariy_Bog Club",
+     "date": "2026-12-23"
+    },
+    {
+     "league": "WINLINE Star Series Season 5",
+     "radiant": "Recrent Club",
+     "dire": "Rostikfacekid Club",
+     "score": "14:45",
+     "winner": "Rostikfacekid Club",
+     "date": "2026-12-23"
     }
    ],
    "players": {
@@ -468,13 +468,13 @@
      },
      {
       "rank": 4,
-      "name": "Niku",
-      "team": "NAVI"
+      "name": "DM",
+      "team": ""
      },
      {
       "rank": 5,
-      "name": "DM",
-      "team": ""
+      "name": "Niku",
+      "team": "NAVI"
      },
      {
       "rank": 6,
@@ -510,18 +510,18 @@
      },
      {
       "rank": 2,
-      "name": "Valois",
-      "team": "FDL"
-     },
-     {
-      "rank": 3,
       "name": "CanadianSerge",
       "team": ""
      },
      {
-      "rank": 4,
+      "rank": 3,
       "name": "asdfasd",
       "team": ""
+     },
+     {
+      "rank": 4,
+      "name": "Valois",
+      "team": "FDL"
      },
      {
       "rank": 5,
@@ -530,28 +530,28 @@
      },
      {
       "rank": 6,
-      "name": "bkpa",
-      "team": "lft"
-     },
-     {
-      "rank": 7,
       "name": "HaixeL",
       "team": ""
      },
      {
+      "rank": 7,
+      "name": "BROLY",
+      "team": ""
+     },
+     {
       "rank": 8,
+      "name": "bkpa",
+      "team": "lft"
+     },
+     {
+      "rank": 9,
       "name": "Captainc0c0",
       "team": ""
      },
      {
-      "rank": 9,
+      "rank": 10,
       "name": "1",
       "team": ""
-     },
-     {
-      "rank": 10,
-      "name": "End",
-      "team": "Compromise"
      }
     ],
     "se_asia": [
@@ -572,12 +572,12 @@
      },
      {
       "rank": 4,
-      "name": "-",
+      "name": "Aronomi",
       "team": ""
      },
      {
       "rank": 5,
-      "name": "Aronomi",
+      "name": "Tokyo",
       "team": ""
      },
      {
@@ -592,18 +592,18 @@
      },
      {
       "rank": 8,
-      "name": "菁",
+      "name": "Аквамен",
       "team": ""
      },
      {
       "rank": 9,
-      "name": "Tokyo",
+      "name": "Gabbi",
       "team": ""
      },
      {
       "rank": 10,
-      "name": "Аквамен",
-      "team": ""
+      "name": "Rusman-",
+      "team": "WOLF"
      }
     ],
     "china": [
@@ -654,7 +654,7 @@
      },
      {
       "rank": 10,
-      "name": "野心家",
+      "name": "Qy1t",
       "team": ""
      }
     ]
