@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "generated": "2026-12-28T09:48:11Z",
+ "generated": "2026-12-29T09:32:39Z",
  "updated": {
-  "dota.teams": "2026-12-28T09:48:11Z",
-  "dota.meta": "2026-12-28T09:48:11Z",
-  "dota.matches": "2026-12-28T09:48:11Z",
-  "dota.players": "2026-12-28T09:48:11Z",
-  "cs.teams": "2026-12-28T09:48:11Z",
-  "dota.tournaments": "2026-12-28T09:48:11Z",
-  "cs.tournaments": "2026-12-28T09:48:11Z",
-  "valorant.tournaments": "2026-12-28T09:48:11Z",
-  "pubg.tournaments": "2026-12-28T09:48:11Z",
-  "fortnite.tournaments": "2026-12-28T09:48:11Z"
+  "dota.teams": "2026-12-29T09:32:39Z",
+  "dota.meta": "2026-12-29T09:32:39Z",
+  "dota.matches": "2026-12-29T09:32:39Z",
+  "dota.players": "2026-12-29T09:32:39Z",
+  "cs.teams": "2026-12-29T09:32:39Z",
+  "dota.tournaments": "2026-12-29T09:32:39Z",
+  "cs.tournaments": "2026-12-29T09:32:39Z",
+  "valorant.tournaments": "2026-12-29T09:32:39Z",
+  "pubg.tournaments": "2026-12-29T09:32:39Z",
+  "fortnite.tournaments": "2026-12-29T09:32:39Z"
  },
  "sources": {
   "dota.teams": {
@@ -85,10 +85,10 @@
      "rank": 3,
      "name": "Natus Vincere",
      "tag": "NAVI",
-     "rating": 1437,
-     "wins": 1550,
+     "rating": 1455,
+     "wins": 1553,
      "losses": 1245,
-     "last": "2026-12-26"
+     "last": "2026-12-28"
     },
     {
      "rank": 4,
@@ -139,10 +139,10 @@
      "rank": 9,
      "name": "Yellow Submarine",
      "tag": "YeS",
-     "rating": 1278,
-     "wins": 434,
+     "rating": 1302,
+     "wins": 436,
      "losses": 322,
-     "last": "2026-12-27"
+     "last": "2026-12-28"
     },
     {
      "rank": 10,
@@ -203,250 +203,250 @@
     "pro": [
      {
       "hero": "Windranger",
-      "picks": 57,
-      "bans": 17,
-      "wr": 38.6
+      "picks": 60,
+      "bans": 14,
+      "wr": 41.7
      },
      {
       "hero": "Void Spirit",
       "picks": 57,
-      "bans": 41,
-      "wr": 47.4
-     },
-     {
-      "hero": "Tiny",
-      "picks": 51,
-      "bans": 33,
-      "wr": 49.0
+      "bans": 35,
+      "wr": 43.9
      },
      {
       "hero": "Ring Master",
-      "picks": 51,
+      "picks": 49,
       "bans": 4,
-      "wr": 60.8
+      "wr": 59.2
      },
      {
-      "hero": "Witch Doctor",
-      "picks": 46,
-      "bans": 26,
-      "wr": 50.0
-     },
-     {
-      "hero": "Earthshaker",
-      "picks": 41,
-      "bans": 46,
-      "wr": 61.0
+      "hero": "Tiny",
+      "picks": 44,
+      "bans": 34,
+      "wr": 52.3
      },
      {
       "hero": "Sand King",
-      "picks": 39,
+      "picks": 41,
+      "bans": 47,
+      "wr": 48.8
+     },
+     {
+      "hero": "Earthshaker",
+      "picks": 36,
       "bans": 48,
-      "wr": 43.6
+      "wr": 61.1
+     },
+     {
+      "hero": "Witch Doctor",
+      "picks": 36,
+      "bans": 27,
+      "wr": 52.8
+     },
+     {
+      "hero": "Techies",
+      "picks": 35,
+      "bans": 18,
+      "wr": 57.1
      },
      {
       "hero": "Shadow Demon",
-      "picks": 35,
-      "bans": 66,
-      "wr": 48.6
+      "picks": 31,
+      "bans": 61,
+      "wr": 48.4
      },
      {
-      "hero": "Kunkka",
-      "picks": 34,
-      "bans": 22,
-      "wr": 52.9
-     },
-     {
-      "hero": "Rubick",
-      "picks": 33,
-      "bans": 7,
-      "wr": 57.6
+      "hero": "Magnus",
+      "picks": 31,
+      "bans": 45,
+      "wr": 51.6
      }
     ],
     "high_best": [
      {
-      "hero": "Omniknight",
-      "picks": 38942,
-      "wr": 55.8
+      "hero": "Abaddon",
+      "picks": 45302,
+      "wr": 56.0
      },
      {
-      "hero": "Abaddon",
-      "picks": 44451,
+      "hero": "Omniknight",
+      "picks": 39867,
       "wr": 55.7
      },
      {
       "hero": "Dazzle",
-      "picks": 29043,
-      "wr": 54.8
-     },
-     {
-      "hero": "Beastmaster",
-      "picks": 32829,
-      "wr": 54.4
+      "picks": 29362,
+      "wr": 54.7
      },
      {
       "hero": "Nyx Assassin",
-      "picks": 29480,
+      "picks": 29963,
       "wr": 54.4
      },
      {
-      "hero": "Shadow Shaman",
-      "picks": 30735,
-      "wr": 53.1
+      "hero": "Beastmaster",
+      "picks": 34578,
+      "wr": 54.2
      },
      {
-      "hero": "Riki",
-      "picks": 21513,
+      "hero": "Shadow Shaman",
+      "picks": 31390,
       "wr": 53.1
      },
      {
       "hero": "Disruptor",
-      "picks": 32105,
+      "picks": 32816,
       "wr": 52.8
      },
      {
-      "hero": "Grimstroke",
-      "picks": 32503,
-      "wr": 52.6
+      "hero": "Riki",
+      "picks": 21759,
+      "wr": 52.8
      },
      {
       "hero": "Monkey King",
-      "picks": 60046,
-      "wr": 52.5
+      "picks": 60985,
+      "wr": 52.6
+     },
+     {
+      "hero": "Grimstroke",
+      "picks": 33069,
+      "wr": 52.6
      }
     ],
     "high_popular": [
      {
       "hero": "Bex",
-      "picks": 111394,
-      "wr": 48.7
+      "picks": 111800,
+      "wr": 48.8
      },
      {
       "hero": "Pudge",
-      "picks": 80595,
+      "picks": 81848,
       "wr": 47.1
      },
      {
       "hero": "Void Spirit",
-      "picks": 68458,
-      "wr": 49.8
+      "picks": 69755,
+      "wr": 49.6
      },
      {
       "hero": "Rubick",
-      "picks": 66579,
+      "picks": 67517,
       "wr": 49.4
      },
      {
       "hero": "Windranger",
-      "picks": 63056,
-      "wr": 51.0
+      "picks": 64313,
+      "wr": 50.9
      },
      {
       "hero": "Earthshaker",
-      "picks": 62962,
+      "picks": 63995,
       "wr": 52.0
      },
      {
       "hero": "Monkey King",
-      "picks": 60046,
-      "wr": 52.5
+      "picks": 60985,
+      "wr": 52.6
      },
      {
       "hero": "Magnus",
-      "picks": 54847,
-      "wr": 50.1
+      "picks": 55593,
+      "wr": 50.2
      },
      {
       "hero": "Invoker",
-      "picks": 52517,
-      "wr": 49.5
+      "picks": 53170,
+      "wr": 49.7
      },
      {
       "hero": "Lion",
-      "picks": 51187,
-      "wr": 49.2
+      "picks": 52347,
+      "wr": 49.1
      }
     ]
    },
    "matches": [
     {
-     "league": "WINLINE Star Series Season 5",
-     "radiant": "gpk Club",
-     "dire": "Daxak Club",
-     "score": "34:10",
-     "winner": "gpk Club",
-     "date": "2026-12-27"
-    },
-    {
-     "league": "WINLINE Star Series Season 5",
-     "radiant": "gpk Club",
-     "dire": "Daxak Club",
-     "score": "35:10",
-     "winner": "gpk Club",
-     "date": "2026-12-27"
-    },
-    {
      "league": "PREMIER SERIES 2",
-     "radiant": "Team Spirit Academy",
-     "dire": "ggsel",
-     "score": "22:35",
-     "winner": "ggsel",
-     "date": "2026-12-27"
-    },
-    {
-     "league": "EPL Masters 2026 ",
-     "radiant": "Pipsqueak + 4",
+     "radiant": "Zero Tenacity",
      "dire": "Yellow Submarine",
-     "score": "49:19",
-     "winner": "Pipsqueak + 4",
-     "date": "2026-12-27"
-    },
-    {
-     "league": "WINLINE Star Series Season 5",
-     "radiant": "gpk Club",
-     "dire": "Daxak Club",
-     "score": "48:16",
-     "winner": "gpk Club",
-     "date": "2026-12-27"
-    },
-    {
-     "league": "PREMIER SERIES 2",
-     "radiant": "ggsel",
-     "dire": "Team Spirit Academy",
-     "score": "44:28",
-     "winner": "ggsel",
-     "date": "2026-12-27"
-    },
-    {
-     "league": "EPL Masters 2026 ",
-     "radiant": "Yellow Submarine",
-     "dire": "Pipsqueak + 4",
-     "score": "42:26",
+     "score": "17:49",
      "winner": "Yellow Submarine",
-     "date": "2026-12-27"
-    },
-    {
-     "league": "WINLINE Star Series Season 5",
-     "radiant": "Daxak Club",
-     "dire": "gpk Club",
-     "score": "30:24",
-     "winner": "Daxak Club",
-     "date": "2026-12-27"
+     "date": "2026-12-28"
     },
     {
      "league": "EPL Masters 2026 ",
-     "radiant": "Pipsqueak + 4",
-     "dire": "Yellow Submarine",
-     "score": "30:13",
-     "winner": "Pipsqueak + 4",
-     "date": "2026-12-27"
+     "radiant": "Natus Vincere",
+     "dire": "Pipsqueak + 4",
+     "score": "59:46",
+     "winner": "Natus Vincere",
+     "date": "2026-12-28"
+    },
+    {
+     "league": "PREMIER SERIES 2",
+     "radiant": "Yellow Submarine",
+     "dire": "Zero Tenacity",
+     "score": "26:17",
+     "winner": "Yellow Submarine",
+     "date": "2026-12-28"
+    },
+    {
+     "league": "EPL Masters 2026 ",
+     "radiant": "Natus Vincere",
+     "dire": "Pipsqueak + 4",
+     "score": "47:42",
+     "winner": "Natus Vincere",
+     "date": "2026-12-28"
+    },
+    {
+     "league": "PREMIER SERIES 2",
+     "radiant": "Legends Gaming",
+     "dire": "MODUS",
+     "score": "31:19",
+     "winner": "Legends Gaming",
+     "date": "2026-12-28"
+    },
+    {
+     "league": "EPL Masters 2026 ",
+     "radiant": "Natus Vincere",
+     "dire": "Pipsqueak + 4",
+     "score": "29:17",
+     "winner": "Natus Vincere",
+     "date": "2026-12-28"
+    },
+    {
+     "league": "PREMIER SERIES 2",
+     "radiant": "Legends Gaming",
+     "dire": "MODUS",
+     "score": "36:19",
+     "winner": "Legends Gaming",
+     "date": "2026-12-28"
     },
     {
      "league": "PREMIER SERIES 2",
      "radiant": "Monaspa",
-     "dire": "4Pirates",
-     "score": "27:35",
-     "winner": "Monaspa",
-     "date": "2026-12-27"
+     "dire": "MODUS",
+     "score": "19:37",
+     "winner": "MODUS",
+     "date": "2026-12-28"
+    },
+    {
+     "league": "PREMIER SERIES 2",
+     "radiant": "Monaspa",
+     "dire": "MODUS",
+     "score": "11:35",
+     "winner": "MODUS",
+     "date": "2026-12-28"
+    },
+    {
+     "league": "PREMIER SERIES 2",
+     "radiant": "Legends Gaming",
+     "dire": "ggsel",
+     "score": "26:8",
+     "winner": "Legends Gaming",
+     "date": "2026-12-28"
     }
    ],
    "players": {
@@ -483,13 +483,13 @@
      },
      {
       "rank": 7,
-      "name": "Niku",
-      "team": "NAVI"
+      "name": "Nightfall",
+      "team": ""
      },
      {
       "rank": 8,
-      "name": "Nightfall",
-      "team": ""
+      "name": "Niku",
+      "team": "NAVI"
      },
      {
       "rank": 9,
@@ -498,55 +498,55 @@
      },
      {
       "rank": 10,
-      "name": "daze",
-      "team": "NAVI"
+      "name": "Satanic",
+      "team": "PV"
      }
     ],
     "americas": [
      {
       "rank": 1,
-      "name": "@Kreygasm",
-      "team": ""
-     },
-     {
-      "rank": 2,
-      "name": "PELUCHINISBACK EN KICK",
-      "team": "NK"
-     },
-     {
-      "rank": 3,
-      "name": "asdfasd",
-      "team": ""
-     },
-     {
-      "rank": 4,
       "name": "1",
       "team": ""
      },
      {
-      "rank": 5,
-      "name": "Valois",
-      "team": "FDL"
+      "rank": 2,
+      "name": "asdfasd",
+      "team": ""
      },
      {
-      "rank": 6,
+      "rank": 3,
       "name": "CanadianSerge",
       "team": ""
      },
      {
-      "rank": 7,
+      "rank": 4,
+      "name": "Valois",
+      "team": "FDL"
+     },
+     {
+      "rank": 5,
+      "name": "@Kreygasm",
+      "team": ""
+     },
+     {
+      "rank": 6,
       "name": "BROLY",
       "team": ""
      },
      {
-      "rank": 8,
+      "rank": 7,
       "name": "TvT",
       "team": ""
      },
      {
-      "rank": 9,
+      "rank": 8,
       "name": "SoLotic",
       "team": "Awake"
+     },
+     {
+      "rank": 9,
+      "name": "Demon",
+      "team": "WD"
      },
      {
       "rank": 10,
@@ -562,17 +562,17 @@
      },
      {
       "rank": 2,
-      "name": "SPACEMAN",
+      "name": "工藤",
       "team": ""
      },
      {
       "rank": 3,
-      "name": "MamangDaya",
+      "name": "SPACEMAN",
       "team": ""
      },
      {
       "rank": 4,
-      "name": "Tokyo",
+      "name": "MamangDaya",
       "team": ""
      },
      {
@@ -582,7 +582,7 @@
      },
      {
       "rank": 6,
-      "name": "工藤",
+      "name": "Tokyo",
       "team": ""
      },
      {
@@ -624,26 +624,26 @@
      },
      {
       "rank": 4,
+      "name": "一骑绝橙",
+      "team": ""
+     },
+     {
+      "rank": 5,
       "name": "911",
       "team": "Se.An"
      },
      {
-      "rank": 5,
+      "rank": 6,
       "name": "benzema",
       "team": ""
      },
      {
-      "rank": 6,
+      "rank": 7,
       "name": "手镯33",
       "team": ""
      },
      {
-      "rank": 7,
-      "name": "KY",
-      "team": ""
-     },
-     {
-      "rank": 7,
+      "rank": 8,
       "name": "shElly",
       "team": ""
      },
