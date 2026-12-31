@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "generated": "2026-12-30T09:18:44Z",
+ "generated": "2026-12-31T09:24:45Z",
  "updated": {
-  "dota.teams": "2026-12-30T09:18:44Z",
-  "dota.meta": "2026-12-30T09:18:44Z",
-  "dota.matches": "2026-12-30T09:18:44Z",
-  "dota.players": "2026-12-30T09:18:44Z",
-  "cs.teams": "2026-12-30T09:18:44Z",
-  "dota.tournaments": "2026-12-29T09:32:39Z",
-  "cs.tournaments": "2026-12-29T09:32:39Z",
-  "valorant.tournaments": "2026-12-29T09:32:39Z",
-  "pubg.tournaments": "2026-12-29T09:32:39Z",
-  "fortnite.tournaments": "2026-12-29T09:32:39Z"
+  "dota.teams": "2026-12-31T09:24:45Z",
+  "dota.meta": "2026-12-31T09:24:45Z",
+  "dota.matches": "2026-12-31T09:24:45Z",
+  "dota.players": "2026-12-31T09:24:45Z",
+  "cs.teams": "2026-12-31T09:24:45Z",
+  "dota.tournaments": "2026-12-31T09:24:45Z",
+  "cs.tournaments": "2026-12-31T09:24:45Z",
+  "valorant.tournaments": "2026-12-31T09:24:45Z",
+  "pubg.tournaments": "2026-12-31T09:24:45Z",
+  "fortnite.tournaments": "2026-12-31T09:24:45Z"
  },
  "sources": {
   "dota.teams": {
@@ -40,24 +40,24 @@
    "note": "нет секрета PUBG_API_KEY"
   },
   "dota.tournaments": {
-   "ok": false,
-   "error": "ParseError: Liquipedia недоступна; Tier_1_Tournaments: HTTP 429 (liquipedia.net/dota2/api.php); Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Tier_2_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены"
+   "ok": true,
+   "n": 22
   },
   "cs.tournaments": {
-   "ok": false,
-   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
+   "ok": true,
+   "n": 22
   },
   "valorant.tournaments": {
-   "ok": false,
-   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
+   "ok": true,
+   "n": 19
   },
   "pubg.tournaments": {
-   "ok": false,
-   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
+   "ok": true,
+   "n": 12
   },
   "fortnite.tournaments": {
-   "ok": false,
-   "error": "ParseError: Liquipedia недоступна; S-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; A-Tier_Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальные пропущены; Portal:Tournaments: Liquipedia ограничила запросы (429) в этом запуске, остальн"
+   "ok": true,
+   "n": 12
   }
  },
  "games": {
@@ -203,167 +203,167 @@
     "pro": [
      {
       "hero": "Windranger",
-      "picks": 55,
-      "bans": 11,
-      "wr": 43.6
+      "picks": 45,
+      "bans": 7,
+      "wr": 46.7
      },
      {
       "hero": "Void Spirit",
-      "picks": 49,
-      "bans": 38,
-      "wr": 49.0
+      "picks": 35,
+      "bans": 35,
+      "wr": 51.4
      },
      {
       "hero": "Ring Master",
-      "picks": 41,
+      "picks": 32,
       "bans": 4,
-      "wr": 56.1
+      "wr": 53.1
      },
      {
       "hero": "Sand King",
-      "picks": 38,
-      "bans": 43,
-      "wr": 50.0
+      "picks": 29,
+      "bans": 36,
+      "wr": 48.3
      },
      {
       "hero": "Earthshaker",
-      "picks": 33,
-      "bans": 46,
-      "wr": 63.6
-     },
-     {
-      "hero": "Techies",
-      "picks": 33,
-      "bans": 17,
-      "wr": 51.5
+      "picks": 26,
+      "bans": 37,
+      "wr": 65.4
      },
      {
       "hero": "Tiny",
-      "picks": 31,
-      "bans": 40,
-      "wr": 45.2
+      "picks": 25,
+      "bans": 35,
+      "wr": 48.0
+     },
+     {
+      "hero": "Techies",
+      "picks": 25,
+      "bans": 10,
+      "wr": 52.0
      },
      {
       "hero": "Witch Doctor",
-      "picks": 29,
-      "bans": 24,
-      "wr": 51.7
-     },
-     {
-      "hero": "Kez",
-      "picks": 27,
-      "bans": 33,
-      "wr": 37.0
+      "picks": 24,
+      "bans": 19,
+      "wr": 54.2
      },
      {
       "hero": "Shadow Demon",
-      "picks": 26,
-      "bans": 55,
-      "wr": 57.7
+      "picks": 22,
+      "bans": 42,
+      "wr": 54.5
+     },
+     {
+      "hero": "Monkey King",
+      "picks": 22,
+      "bans": 36,
+      "wr": 59.1
      }
     ],
     "high_best": [
      {
-      "hero": "Abaddon",
-      "picks": 45938,
-      "wr": 55.8
-     },
-     {
       "hero": "Omniknight",
-      "picks": 40690,
-      "wr": 55.8
+      "picks": 41675,
+      "wr": 56.0
      },
      {
-      "hero": "Nyx Assassin",
-      "picks": 30290,
-      "wr": 54.6
+      "hero": "Abaddon",
+      "picks": 46529,
+      "wr": 55.9
      },
      {
       "hero": "Dazzle",
-      "picks": 29565,
-      "wr": 54.6
+      "picks": 29831,
+      "wr": 54.7
+     },
+     {
+      "hero": "Nyx Assassin",
+      "picks": 30741,
+      "wr": 54.5
      },
      {
       "hero": "Beastmaster",
-      "picks": 36167,
+      "picks": 37878,
       "wr": 54.2
      },
      {
       "hero": "Shadow Shaman",
-      "picks": 31836,
-      "wr": 53.2
+      "picks": 32395,
+      "wr": 53.0
      },
      {
       "hero": "Monkey King",
-      "picks": 61536,
+      "picks": 62218,
       "wr": 52.8
      },
      {
       "hero": "Disruptor",
-      "picks": 33475,
+      "picks": 33891,
       "wr": 52.8
      },
      {
       "hero": "Grimstroke",
-      "picks": 33531,
+      "picks": 34143,
       "wr": 52.6
      },
      {
       "hero": "Riki",
-      "picks": 21680,
+      "picks": 21657,
       "wr": 52.6
      }
     ],
     "high_popular": [
      {
       "hero": "Bex",
-      "picks": 111577,
-      "wr": 48.9
+      "picks": 112174,
+      "wr": 49.0
      },
      {
       "hero": "Pudge",
-      "picks": 82629,
-      "wr": 47.2
+      "picks": 83763,
+      "wr": 47.1
      },
      {
       "hero": "Void Spirit",
-      "picks": 70848,
-      "wr": 49.6
+      "picks": 71992,
+      "wr": 49.5
      },
      {
       "hero": "Rubick",
-      "picks": 68336,
+      "picks": 69177,
       "wr": 49.5
      },
      {
       "hero": "Windranger",
-      "picks": 65287,
-      "wr": 50.7
+      "picks": 66444,
+      "wr": 50.6
      },
      {
       "hero": "Earthshaker",
-      "picks": 64474,
-      "wr": 52.0
+      "picks": 65357,
+      "wr": 51.9
      },
      {
       "hero": "Monkey King",
-      "picks": 61536,
+      "picks": 62218,
       "wr": 52.8
      },
      {
       "hero": "Magnus",
-      "picks": 56051,
-      "wr": 50.2
-     },
-     {
-      "hero": "Invoker",
-      "picks": 53346,
-      "wr": 49.6
+      "picks": 56541,
+      "wr": 50.0
      },
      {
       "hero": "Tiny",
-      "picks": 53183,
-      "wr": 50.8
+      "picks": 56258,
+      "wr": 50.7
+     },
+     {
+      "hero": "Invoker",
+      "picks": 53979,
+      "wr": 49.5
      }
     ]
    },
@@ -453,7 +453,7 @@
     "europe": [
      {
       "rank": 1,
-      "name": "9Class",
+      "name": "Satanic",
       "team": "PV"
      },
      {
@@ -467,9 +467,9 @@
       "team": "1win"
      },
      {
-      "rank": 3,
-      "name": "Satanic",
-      "team": "PV"
+      "rank": 4,
+      "name": "E11EVEN",
+      "team": ""
      },
      {
       "rank": 5,
@@ -488,24 +488,24 @@
      },
      {
       "rank": 8,
-      "name": "E11EVEN",
-      "team": ""
-     },
-     {
-      "rank": 9,
       "name": "daze",
       "team": "NAVI"
      },
      {
-      "rank": 10,
+      "rank": 9,
       "name": "Saberlight",
+      "team": ""
+     },
+     {
+      "rank": 10,
+      "name": "SSS",
       "team": ""
      }
     ],
     "americas": [
      {
       "rank": 1,
-      "name": "1",
+      "name": "CanadianSerge",
       "team": ""
      },
      {
@@ -515,70 +515,70 @@
      },
      {
       "rank": 3,
-      "name": "CanadianSerge",
+      "name": "1",
       "team": ""
      },
      {
       "rank": 4,
-      "name": "@Kreygasm",
-      "team": ""
-     },
-     {
-      "rank": 5,
-      "name": "SoLotic",
-      "team": "Awake"
-     },
-     {
-      "rank": 6,
       "name": "TvT",
       "team": ""
      },
      {
-      "rank": 7,
-      "name": "BROLY",
+      "rank": 5,
+      "name": "@Kreygasm",
       "team": ""
      },
      {
-      "rank": 8,
-      "name": "bkpa",
-      "team": "lft"
+      "rank": 6,
+      "name": "SoLotic",
+      "team": "Awake"
      },
      {
-      "rank": 9,
+      "rank": 7,
       "name": "Demon",
       "team": "WD"
      },
      {
-      "rank": 10,
+      "rank": 8,
       "name": "Captainc0c0",
+      "team": ""
+     },
+     {
+      "rank": 9,
+      "name": "bkpa",
+      "team": "lft"
+     },
+     {
+      "rank": 10,
+      "name": "AlienManaBanana",
       "team": ""
      }
     ],
     "se_asia": [
      {
       "rank": 1,
-      "name": "η Cassiopeiae",
-      "team": "剑指傻雕"
-     },
-     {
-      "rank": 2,
       "name": "工藤",
       "team": ""
      },
      {
-      "rank": 3,
-      "name": "SPACEMAN",
-      "team": ""
+      "rank": 2,
+      "name": "η Cassiopeiae",
+      "team": "剑指傻雕"
      },
      {
-      "rank": 4,
+      "rank": 3,
       "name": "MamangDaya",
       "team": ""
      },
      {
-      "rank": 5,
+      "rank": 4,
       "name": "IYO",
       "team": "剑指傻雕"
+     },
+     {
+      "rank": 5,
+      "name": "差点没登上游戏",
+      "team": ""
      },
      {
       "rank": 6,
@@ -592,12 +592,12 @@
      },
      {
       "rank": 8,
-      "name": "差点没登上游戏",
+      "name": "Myut",
       "team": ""
      },
      {
       "rank": 9,
-      "name": "GoOd 2",
+      "name": "Yoorichi",
       "team": ""
      },
      {
@@ -614,12 +614,12 @@
      },
      {
       "rank": 2,
-      "name": "saki",
+      "name": "江浙沪男酮+奥斯达逸风",
       "team": ""
      },
      {
       "rank": 3,
-      "name": "Doppelgänger",
+      "name": "saki",
       "team": ""
      },
      {
@@ -629,22 +629,22 @@
      },
      {
       "rank": 5,
+      "name": "Doppelgänger",
+      "team": ""
+     },
+     {
+      "rank": 6,
       "name": "911",
       "team": "Se.An"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "name": "手镯33",
       "team": ""
      },
      {
-      "rank": 7,
-      "name": "benzema",
-      "team": ""
-     },
-     {
       "rank": 8,
-      "name": "大爹眼镜",
+      "name": "benzema",
       "team": ""
      },
      {
@@ -654,7 +654,7 @@
      },
      {
       "rank": 10,
-      "name": "做一个温柔的人",
+      "name": "大爹眼镜",
       "team": ""
      }
     ]
@@ -1140,16 +1140,6 @@
      "status": "upcoming"
     },
     {
-     "name": "FISSURE Playground #6",
-     "start": "2027-04-15",
-     "end": "2027-04-26",
-     "prize": "",
-     "winner": null,
-     "runner_up": null,
-     "tier": "S",
-     "status": "upcoming"
-    },
-    {
      "name": "PGL Ulaanbaatar 2027",
      "start": "2027-04-16",
      "end": "2027-04-25",
@@ -1164,6 +1154,16 @@
      "start": "2027-05-03",
      "end": "2027-05-09",
      "prize": "$1,000,000",
+     "winner": null,
+     "runner_up": null,
+     "tier": "S",
+     "status": "upcoming"
+    },
+    {
+     "name": "BLAST Open Ulaanbaatar 2027",
+     "start": "2027-05-10",
+     "end": "2027-05-23",
+     "prize": "$1,250,000",
      "winner": null,
      "runner_up": null,
      "tier": "S",
