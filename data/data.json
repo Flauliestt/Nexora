@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "generated": "2026-12-31T09:24:45Z",
+ "generated": "2027-01-01T09:45:12Z",
  "updated": {
-  "dota.teams": "2026-12-31T09:24:45Z",
-  "dota.meta": "2026-12-31T09:24:45Z",
-  "dota.matches": "2026-12-31T09:24:45Z",
-  "dota.players": "2026-12-31T09:24:45Z",
-  "cs.teams": "2026-12-31T09:24:45Z",
-  "dota.tournaments": "2026-12-31T09:24:45Z",
-  "cs.tournaments": "2026-12-31T09:24:45Z",
-  "valorant.tournaments": "2026-12-31T09:24:45Z",
-  "pubg.tournaments": "2026-12-31T09:24:45Z",
-  "fortnite.tournaments": "2026-12-31T09:24:45Z"
+  "dota.teams": "2027-01-01T09:45:12Z",
+  "dota.meta": "2027-01-01T09:45:12Z",
+  "dota.matches": "2027-01-01T09:45:12Z",
+  "dota.players": "2027-01-01T09:45:12Z",
+  "cs.teams": "2027-01-01T09:45:12Z",
+  "dota.tournaments": "2027-01-01T09:45:12Z",
+  "cs.tournaments": "2027-01-01T09:45:12Z",
+  "valorant.tournaments": "2027-01-01T09:45:12Z",
+  "pubg.tournaments": "2027-01-01T09:45:12Z",
+  "fortnite.tournaments": "2027-01-01T09:45:12Z"
  },
  "sources": {
   "dota.teams": {
@@ -203,167 +203,167 @@
     "pro": [
      {
       "hero": "Windranger",
-      "picks": 45,
-      "bans": 7,
-      "wr": 46.7
+      "picks": 35,
+      "bans": 6,
+      "wr": 48.6
      },
      {
       "hero": "Void Spirit",
-      "picks": 35,
-      "bans": 35,
-      "wr": 51.4
-     },
-     {
-      "hero": "Ring Master",
-      "picks": 32,
-      "bans": 4,
-      "wr": 53.1
+      "picks": 27,
+      "bans": 28,
+      "wr": 48.1
      },
      {
       "hero": "Sand King",
-      "picks": 29,
-      "bans": 36,
-      "wr": 48.3
+      "picks": 24,
+      "bans": 25,
+      "wr": 50.0
      },
      {
-      "hero": "Earthshaker",
-      "picks": 26,
-      "bans": 37,
-      "wr": 65.4
-     },
-     {
-      "hero": "Tiny",
-      "picks": 25,
-      "bans": 35,
-      "wr": 48.0
-     },
-     {
-      "hero": "Techies",
-      "picks": 25,
-      "bans": 10,
-      "wr": 52.0
+      "hero": "Ring Master",
+      "picks": 21,
+      "bans": 3,
+      "wr": 42.9
      },
      {
       "hero": "Witch Doctor",
-      "picks": 24,
-      "bans": 19,
-      "wr": 54.2
+      "picks": 20,
+      "bans": 12,
+      "wr": 55.0
      },
      {
-      "hero": "Shadow Demon",
-      "picks": 22,
-      "bans": 42,
-      "wr": 54.5
+      "hero": "Earthshaker",
+      "picks": 19,
+      "bans": 28,
+      "wr": 68.4
+     },
+     {
+      "hero": "Techies",
+      "picks": 19,
+      "bans": 5,
+      "wr": 57.9
      },
      {
       "hero": "Monkey King",
-      "picks": 22,
-      "bans": 36,
-      "wr": 59.1
+      "picks": 17,
+      "bans": 27,
+      "wr": 52.9
+     },
+     {
+      "hero": "Dark Willow",
+      "picks": 16,
+      "bans": 5,
+      "wr": 50.0
+     },
+     {
+      "hero": "Kez",
+      "picks": 16,
+      "bans": 22,
+      "wr": 31.2
      }
     ],
     "high_best": [
      {
       "hero": "Omniknight",
-      "picks": 41675,
-      "wr": 56.0
-     },
-     {
-      "hero": "Abaddon",
-      "picks": 46529,
+      "picks": 40921,
       "wr": 55.9
      },
      {
-      "hero": "Dazzle",
-      "picks": 29831,
-      "wr": 54.7
+      "hero": "Abaddon",
+      "picks": 45482,
+      "wr": 55.8
      },
      {
-      "hero": "Nyx Assassin",
-      "picks": 30741,
+      "hero": "Dazzle",
+      "picks": 28858,
       "wr": 54.5
      },
      {
       "hero": "Beastmaster",
-      "picks": 37878,
+      "picks": 37886,
+      "wr": 54.2
+     },
+     {
+      "hero": "Nyx Assassin",
+      "picks": 30252,
       "wr": 54.2
      },
      {
       "hero": "Shadow Shaman",
-      "picks": 32395,
-      "wr": 53.0
-     },
-     {
-      "hero": "Monkey King",
-      "picks": 62218,
-      "wr": 52.8
-     },
-     {
-      "hero": "Disruptor",
-      "picks": 33891,
-      "wr": 52.8
-     },
-     {
-      "hero": "Grimstroke",
-      "picks": 34143,
-      "wr": 52.6
+      "picks": 31699,
+      "wr": 53.2
      },
      {
       "hero": "Riki",
-      "picks": 21657,
+      "picks": 21091,
+      "wr": 52.9
+     },
+     {
+      "hero": "Monkey King",
+      "picks": 60569,
+      "wr": 52.7
+     },
+     {
+      "hero": "Disruptor",
+      "picks": 33302,
       "wr": 52.6
+     },
+     {
+      "hero": "Grimstroke",
+      "picks": 33221,
+      "wr": 52.5
      }
     ],
     "high_popular": [
      {
       "hero": "Bex",
-      "picks": 112174,
-      "wr": 49.0
+      "picks": 108554,
+      "wr": 49.1
      },
      {
       "hero": "Pudge",
-      "picks": 83763,
-      "wr": 47.1
+      "picks": 81451,
+      "wr": 47.2
      },
      {
       "hero": "Void Spirit",
-      "picks": 71992,
+      "picks": 69877,
       "wr": 49.5
      },
      {
       "hero": "Rubick",
-      "picks": 69177,
+      "picks": 67502,
       "wr": 49.5
      },
      {
       "hero": "Windranger",
-      "picks": 66444,
-      "wr": 50.6
-     },
-     {
-      "hero": "Earthshaker",
-      "picks": 65357,
-      "wr": 51.9
-     },
-     {
-      "hero": "Monkey King",
-      "picks": 62218,
-      "wr": 52.8
-     },
-     {
-      "hero": "Magnus",
-      "picks": 56541,
-      "wr": 50.0
-     },
-     {
-      "hero": "Tiny",
-      "picks": 56258,
+      "picks": 64939,
       "wr": 50.7
      },
      {
-      "hero": "Invoker",
-      "picks": 53979,
-      "wr": 49.5
+      "hero": "Earthshaker",
+      "picks": 63756,
+      "wr": 51.8
+     },
+     {
+      "hero": "Monkey King",
+      "picks": 60569,
+      "wr": 52.7
+     },
+     {
+      "hero": "Tiny",
+      "picks": 57017,
+      "wr": 50.6
+     },
+     {
+      "hero": "Magnus",
+      "picks": 54794,
+      "wr": 50.2
+     },
+     {
+      "hero": "Sand King",
+      "picks": 53116,
+      "wr": 52.4
      }
     ]
    },
@@ -463,43 +463,43 @@
      },
      {
       "rank": 3,
-      "name": "Pure",
-      "team": "1win"
-     },
-     {
-      "rank": 4,
       "name": "E11EVEN",
       "team": ""
      },
      {
-      "rank": 5,
+      "rank": 4,
       "name": "bzm",
       "team": "1win"
      },
      {
-      "rank": 6,
+      "rank": 5,
       "name": "Nightfall",
       "team": ""
      },
      {
-      "rank": 7,
+      "rank": 6,
       "name": "Niku",
       "team": "NAVI"
      },
      {
-      "rank": 8,
+      "rank": 7,
       "name": "daze",
       "team": "NAVI"
      },
      {
-      "rank": 9,
+      "rank": 8,
       "name": "Saberlight",
       "team": ""
      },
      {
-      "rank": 10,
+      "rank": 9,
       "name": "SSS",
       "team": ""
+     },
+     {
+      "rank": 10,
+      "name": "CHIRAJUNIOR",
+      "team": "TY"
      }
     ],
     "americas": [
@@ -515,17 +515,17 @@
      },
      {
       "rank": 3,
-      "name": "1",
-      "team": ""
-     },
-     {
-      "rank": 4,
       "name": "TvT",
       "team": ""
      },
      {
+      "rank": 4,
+      "name": "1",
+      "team": ""
+     },
+     {
       "rank": 5,
-      "name": "@Kreygasm",
+      "name": "9K SMURF PMA",
       "team": ""
      },
      {
@@ -545,29 +545,29 @@
      },
      {
       "rank": 9,
-      "name": "bkpa",
-      "team": "lft"
+      "name": "好好休息",
+      "team": ""
      },
      {
       "rank": 10,
-      "name": "AlienManaBanana",
+      "name": "Cc𝓝ℰk♡ฅ•ω•ฅ",
       "team": ""
      }
     ],
     "se_asia": [
      {
       "rank": 1,
-      "name": "工藤",
-      "team": ""
-     },
-     {
-      "rank": 2,
       "name": "η Cassiopeiae",
       "team": "剑指傻雕"
      },
      {
-      "rank": 3,
+      "rank": 2,
       "name": "MamangDaya",
+      "team": ""
+     },
+     {
+      "rank": 2,
+      "name": "差点没登上游戏",
       "team": ""
      },
      {
@@ -577,32 +577,32 @@
      },
      {
       "rank": 5,
-      "name": "差点没登上游戏",
-      "team": ""
-     },
-     {
-      "rank": 6,
       "name": "Tokyo",
       "team": ""
      },
      {
-      "rank": 7,
+      "rank": 6,
       "name": "Gabbi",
       "team": ""
      },
      {
-      "rank": 8,
+      "rank": 7,
       "name": "Myut",
       "team": ""
      },
      {
-      "rank": 9,
+      "rank": 8,
       "name": "Yoorichi",
       "team": ""
      },
      {
-      "rank": 10,
+      "rank": 9,
       "name": "Aomine Daiki-",
+      "team": ""
+     },
+     {
+      "rank": 10,
+      "name": "ReturN宝贝怪物666AKA2004T",
       "team": ""
      }
     ],
@@ -624,12 +624,12 @@
      },
      {
       "rank": 4,
-      "name": "一骑绝橙",
+      "name": "Doppelgänger",
       "team": ""
      },
      {
       "rank": 5,
-      "name": "Doppelgänger",
+      "name": "一骑绝橙",
       "team": ""
      },
      {
@@ -644,17 +644,17 @@
      },
      {
       "rank": 8,
-      "name": "benzema",
-      "team": ""
-     },
-     {
-      "rank": 9,
       "name": "shElly",
       "team": ""
      },
      {
-      "rank": 10,
+      "rank": 9,
       "name": "大爹眼镜",
+      "team": ""
+     },
+     {
+      "rank": 10,
+      "name": "天庭工会的特产是啥？",
       "team": ""
      }
     ]
@@ -682,9 +682,9 @@
     },
     {
      "name": "PGL Wallachia Season 10",
-     "start": "2027-03-02",
+     "start": "2027-03-06",
      "end": "2027-03-14",
-     "prize": "$1,000,000",
+     "prize": "$800,000",
      "winner": null,
      "runner_up": null,
      "tier": "1",
@@ -722,9 +722,9 @@
     },
     {
      "name": "PGL Wallachia Season 11",
-     "start": "2027-05-11",
+     "start": "2027-05-15",
      "end": "2027-05-23",
-     "prize": "$1,000,000",
+     "prize": "$800,000",
      "winner": null,
      "runner_up": null,
      "tier": "1",
@@ -741,20 +741,20 @@
      "status": "upcoming"
     },
     {
-     "name": "BLAST SLAM XII",
-     "start": "2027-09-17",
-     "end": "2027-09-26",
-     "prize": "$750,000",
+     "name": "PGL Wallachia Season 12",
+     "start": "2027-06-19",
+     "end": "2027-06-27",
+     "prize": "$800,000",
      "winner": null,
      "runner_up": null,
      "tier": "1",
      "status": "upcoming"
     },
     {
-     "name": "PGL Wallachia Season 12",
-     "start": "2027-10-19",
-     "end": "2027-10-31",
-     "prize": "$1,000,000",
+     "name": "BLAST SLAM XII",
+     "start": "2027-09-17",
+     "end": "2027-09-26",
+     "prize": "$750,000",
      "winner": null,
      "runner_up": null,
      "tier": "1",
