@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "generated": "2027-01-01T09:45:12Z",
+ "generated": "2027-01-02T09:07:19Z",
  "updated": {
-  "dota.teams": "2027-01-01T09:45:12Z",
-  "dota.meta": "2027-01-01T09:45:12Z",
-  "dota.matches": "2027-01-01T09:45:12Z",
-  "dota.players": "2027-01-01T09:45:12Z",
-  "cs.teams": "2027-01-01T09:45:12Z",
-  "dota.tournaments": "2027-01-01T09:45:12Z",
-  "cs.tournaments": "2027-01-01T09:45:12Z",
-  "valorant.tournaments": "2027-01-01T09:45:12Z",
-  "pubg.tournaments": "2027-01-01T09:45:12Z",
-  "fortnite.tournaments": "2027-01-01T09:45:12Z"
+  "dota.teams": "2027-01-02T09:07:19Z",
+  "dota.meta": "2027-01-02T09:07:19Z",
+  "dota.matches": "2027-01-02T09:07:19Z",
+  "dota.players": "2027-01-02T09:07:19Z",
+  "cs.teams": "2027-01-02T09:07:19Z",
+  "dota.tournaments": "2027-01-02T09:07:19Z",
+  "cs.tournaments": "2027-01-02T09:07:19Z",
+  "valorant.tournaments": "2027-01-02T09:07:19Z",
+  "pubg.tournaments": "2027-01-02T09:07:19Z",
+  "fortnite.tournaments": "2027-01-02T09:07:19Z"
  },
  "sources": {
   "dota.teams": {
@@ -203,167 +203,167 @@
     "pro": [
      {
       "hero": "Windranger",
-      "picks": 35,
-      "bans": 6,
-      "wr": 48.6
-     },
-     {
-      "hero": "Void Spirit",
       "picks": 27,
-      "bans": 28,
+      "bans": 3,
       "wr": 48.1
      },
      {
       "hero": "Sand King",
-      "picks": 24,
-      "bans": 25,
+      "picks": 18,
+      "bans": 15,
       "wr": 50.0
      },
      {
-      "hero": "Ring Master",
-      "picks": 21,
-      "bans": 3,
-      "wr": 42.9
-     },
-     {
-      "hero": "Witch Doctor",
-      "picks": 20,
-      "bans": 12,
-      "wr": 55.0
-     },
-     {
-      "hero": "Earthshaker",
-      "picks": 19,
-      "bans": 28,
-      "wr": 68.4
+      "hero": "Void Spirit",
+      "picks": 15,
+      "bans": 21,
+      "wr": 46.7
      },
      {
       "hero": "Techies",
-      "picks": 19,
-      "bans": 5,
-      "wr": 57.9
+      "picks": 13,
+      "bans": 4,
+      "wr": 46.2
      },
      {
       "hero": "Monkey King",
-      "picks": 17,
-      "bans": 27,
-      "wr": 52.9
+      "picks": 13,
+      "bans": 18,
+      "wr": 53.8
+     },
+     {
+      "hero": "Ring Master",
+      "picks": 13,
+      "bans": 1,
+      "wr": 38.5
      },
      {
       "hero": "Dark Willow",
-      "picks": 16,
-      "bans": 5,
+      "picks": 12,
+      "bans": 3,
       "wr": 50.0
      },
      {
       "hero": "Kez",
-      "picks": 16,
-      "bans": 22,
-      "wr": 31.2
+      "picks": 11,
+      "bans": 14,
+      "wr": 36.4
+     },
+     {
+      "hero": "Witch Doctor",
+      "picks": 10,
+      "bans": 8,
+      "wr": 40.0
+     },
+     {
+      "hero": "Invoker",
+      "picks": 10,
+      "bans": 8,
+      "wr": 90.0
      }
     ],
     "high_best": [
      {
-      "hero": "Omniknight",
-      "picks": 40921,
-      "wr": 55.9
-     },
-     {
       "hero": "Abaddon",
-      "picks": 45482,
+      "picks": 45423,
       "wr": 55.8
      },
      {
+      "hero": "Omniknight",
+      "picks": 41428,
+      "wr": 55.7
+     },
+     {
       "hero": "Dazzle",
-      "picks": 28858,
+      "picks": 28792,
       "wr": 54.5
      },
      {
       "hero": "Beastmaster",
-      "picks": 37886,
-      "wr": 54.2
+      "picks": 39479,
+      "wr": 54.1
      },
      {
       "hero": "Nyx Assassin",
-      "picks": 30252,
-      "wr": 54.2
+      "picks": 30215,
+      "wr": 54.0
      },
      {
       "hero": "Shadow Shaman",
-      "picks": 31699,
-      "wr": 53.2
-     },
-     {
-      "hero": "Riki",
-      "picks": 21091,
+      "picks": 31789,
       "wr": 52.9
      },
      {
-      "hero": "Monkey King",
-      "picks": 60569,
+      "hero": "Grimstroke",
+      "picks": 33062,
       "wr": 52.7
      },
      {
-      "hero": "Disruptor",
-      "picks": 33302,
-      "wr": 52.6
+      "hero": "Monkey King",
+      "picks": 60048,
+      "wr": 52.5
      },
      {
-      "hero": "Grimstroke",
-      "picks": 33221,
-      "wr": 52.5
+      "hero": "Sven",
+      "picks": 46515,
+      "wr": 52.4
+     },
+     {
+      "hero": "Disruptor",
+      "picks": 33491,
+      "wr": 52.4
      }
     ],
     "high_popular": [
      {
       "hero": "Bex",
-      "picks": 108554,
+      "picks": 107791,
       "wr": 49.1
      },
      {
       "hero": "Pudge",
-      "picks": 81451,
-      "wr": 47.2
+      "picks": 81651,
+      "wr": 47.4
      },
      {
       "hero": "Void Spirit",
-      "picks": 69877,
+      "picks": 69739,
       "wr": 49.5
      },
      {
       "hero": "Rubick",
-      "picks": 67502,
-      "wr": 49.5
+      "picks": 67598,
+      "wr": 49.6
      },
      {
       "hero": "Windranger",
-      "picks": 64939,
+      "picks": 64701,
       "wr": 50.7
      },
      {
       "hero": "Earthshaker",
-      "picks": 63756,
+      "picks": 63680,
       "wr": 51.8
      },
      {
       "hero": "Monkey King",
-      "picks": 60569,
-      "wr": 52.7
+      "picks": 60048,
+      "wr": 52.5
      },
      {
       "hero": "Tiny",
-      "picks": 57017,
-      "wr": 50.6
+      "picks": 59263,
+      "wr": 50.4
      },
      {
       "hero": "Magnus",
-      "picks": 54794,
+      "picks": 54147,
       "wr": 50.2
      },
      {
       "hero": "Sand King",
-      "picks": 53116,
-      "wr": 52.4
+      "picks": 53603,
+      "wr": 52.3
      }
     ]
    },
@@ -468,59 +468,59 @@
      },
      {
       "rank": 4,
-      "name": "bzm",
-      "team": "1win"
-     },
-     {
-      "rank": 5,
       "name": "Nightfall",
       "team": ""
      },
      {
-      "rank": 6,
+      "rank": 5,
       "name": "Niku",
       "team": "NAVI"
      },
      {
-      "rank": 7,
+      "rank": 6,
       "name": "daze",
       "team": "NAVI"
      },
      {
-      "rank": 8,
+      "rank": 7,
       "name": "Saberlight",
       "team": ""
      },
      {
-      "rank": 9,
+      "rank": 8,
       "name": "SSS",
       "team": ""
      },
      {
-      "rank": 10,
+      "rank": 9,
       "name": "CHIRAJUNIOR",
       "team": "TY"
+     },
+     {
+      "rank": 10,
+      "name": "Antares",
+      "team": ""
      }
     ],
     "americas": [
      {
       "rank": 1,
-      "name": "CanadianSerge",
+      "name": "Noel",
       "team": ""
      },
      {
       "rank": 2,
-      "name": "asdfasd",
+      "name": "CanadianSerge",
       "team": ""
      },
      {
       "rank": 3,
-      "name": "TvT",
+      "name": "1",
       "team": ""
      },
      {
       "rank": 4,
-      "name": "1",
+      "name": "TvT",
       "team": ""
      },
      {
@@ -535,22 +535,22 @@
      },
      {
       "rank": 7,
-      "name": "Demon",
-      "team": "WD"
-     },
-     {
-      "rank": 8,
       "name": "Captainc0c0",
       "team": ""
      },
      {
-      "rank": 9,
+      "rank": 8,
       "name": "好好休息",
       "team": ""
      },
      {
-      "rank": 10,
+      "rank": 9,
       "name": "Cc𝓝ℰk♡ฅ•ω•ฅ",
+      "team": ""
+     },
+     {
+      "rank": 10,
+      "name": "Learning to Fly-",
       "team": ""
      }
     ],
@@ -562,18 +562,18 @@
      },
      {
       "rank": 2,
-      "name": "MamangDaya",
-      "team": ""
-     },
-     {
-      "rank": 2,
       "name": "差点没登上游戏",
       "team": ""
      },
      {
+      "rank": 3,
+      "name": "MamangDaya",
+      "team": ""
+     },
+     {
       "rank": 4,
-      "name": "IYO",
-      "team": "剑指傻雕"
+      "name": "Myut",
+      "team": ""
      },
      {
       "rank": 5,
@@ -582,27 +582,27 @@
      },
      {
       "rank": 6,
+      "name": "IYO",
+      "team": "剑指傻雕"
+     },
+     {
+      "rank": 6,
       "name": "Gabbi",
       "team": ""
      },
      {
-      "rank": 7,
-      "name": "Myut",
-      "team": ""
+      "rank": 8,
+      "name": "Tino",
+      "team": "XctN"
      },
      {
-      "rank": 8,
+      "rank": 9,
       "name": "Yoorichi",
       "team": ""
      },
      {
-      "rank": 9,
-      "name": "Aomine Daiki-",
-      "team": ""
-     },
-     {
       "rank": 10,
-      "name": "ReturN宝贝怪物666AKA2004T",
+      "name": "Aomine Daiki-",
       "team": ""
      }
     ],
@@ -639,12 +639,12 @@
      },
      {
       "rank": 7,
-      "name": "手镯33",
+      "name": "shElly",
       "team": ""
      },
      {
       "rank": 8,
-      "name": "shElly",
+      "name": "benzema",
       "team": ""
      },
      {
@@ -653,8 +653,8 @@
       "team": ""
      },
      {
-      "rank": 10,
-      "name": "天庭工会的特产是啥？",
+      "rank": 9,
+      "name": "爆眼怪 -)",
       "team": ""
      }
     ]
